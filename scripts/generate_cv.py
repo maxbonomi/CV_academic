@@ -2,6 +2,9 @@
 from pathlib import Path
 from collections import Counter
 import yaml
+from decimal import Decimal, ROUND_HALF_UP
+from urllib.request import urlopen
+import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'generated'
@@ -27,6 +30,29 @@ def amount(row, key):
     if type(value) is not int or value < 0:
         raise ValueError(f'Invalid {key}: {value}')
     return value
+
+# Latest ECB reference rates, fetched once per generator run; never saved.
+rates = {'EUR': Decimal(1)}
+def eur(value, currency):
+    if currency == 'EUR':
+        return Decimal(value)
+    if len(rates) == 1:
+        try:
+            with urlopen('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml', timeout=20) as response:
+                root = ET.fromstring(response.read())
+            daily = {node.attrib['currency']: Decimal(node.attrib['rate'])
+                     for node in root.iter() if 'currency' in node.attrib and 'rate' in node.attrib}
+            if not daily or any(not r.is_finite() or r <= 0 for r in daily.values()):
+                raise ValueError('Invalid ECB rates')
+            rates.update(daily)
+        except Exception as exc:
+            raise RuntimeError('Cannot retrieve latest ECB exchange rates; internet access required') from exc
+    if currency not in rates:
+        raise ValueError(f'No ECB reference rate for {currency}')
+    return Decimal(value) / rates[currency]
+
+def rounded(value):
+    return int(value.quantize(Decimal('1'), rounding=ROUND_HALF_UP))
 
 p, g, c, t = (load(n) for n in ('publications','grants','conference_funding','talks'))
 outputs = {}
@@ -70,30 +96,32 @@ for name, rows, render, category, allowed in [('publications',p,publication,'sta
         last = year
     outputs[name] = '\n\n'.join(lines)
 fund, conf, roles = Counter(), Counter(), Counter()
+research_eur = conference_eur = Decimal(0)
 lines = []
 for row in g:
     lab, total = amount(row,'lab_amount'), amount(row,'total_amount')
     cur, role = row['currency'], row['role']
-    if cur not in {'EUR','DKK'} or role not in {'PI','co-PI'} or lab > total:
+    if role not in {'PI','co-PI'} or lab > total:
         raise ValueError(f'Invalid research grant: {row}')
     fund[cur] += lab; roles[role] += 1
+    research_eur += eur(lab, cur)
     lines.append(item(row['years'],r'\textbf{'+row['agency']+r'}\par '+row['project']+r'\par {\bfseries\num{'+str(lab)+r'}}\slash'+money(total,cur)+', '+role))
 outputs['grants']='\n\n'.join(lines)
 lines=[]
 for row in c:
     val, cur = amount(row,'amount'),row['currency']
-    if cur not in {'EUR','CHF'}: raise ValueError(f'Invalid conference currency: {cur}')
+    conference_eur += eur(val, cur)
     conf[cur]+=val
     lines.append(item(row['year'],r'\textbf{'+row['agency']+r'}\par '+row['event']+r'\par '+money(val,cur)+', '+row['role']))
 outputs['conference_funding']='\n\n'.join(lines)
-totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=fund['EUR'],cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=conf['EUR'],cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
+totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=rounded(research_eur),cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=rounded(conference_eur),cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
 outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
 # Compact funding display for the first page; exact totals remain in the section.
 def compact(value):
     if value >= 1_000_000: return f'{value/1_000_000:.2f}'.rstrip('0').rstrip('.')+'M'
     if value >= 1000: return f'{value/1000:.1f}'.rstrip('0').rstrip('.')+'k'
     return str(value)
-outputs['summaries'] += '\n'+r'\newcommand{\cvfundingCompact}{\euro{}'+compact(fund['EUR'])+(r'\par{\footnotesize + DKK '+compact(fund['DKK'])+'}' if fund['DKK'] else '')+'}'
+outputs['summaries'] += '\n'+r'\newcommand{\cvfundingCompact}{\euro{}'+compact(rounded(research_eur))+'}'
 # Supervision: aggregate individual records, never render personal details.
 positions = {'Permanent staff': 'Permanent staff', 'Postdoc': 'Postdocs',
              'PhD student': 'PhD students', 'Master student': 'Master students'}
