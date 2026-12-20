@@ -59,11 +59,14 @@ def talk(row):
 for name, rows, render, category, allowed in [('publications',p,publication,'status',{'published','preprint','in_press'}),('talks',t,talk,'type',{'invited','scheduled','other'})]:
     last = None
     lines = []
-    for row in sorted(rows,key=lambda r:r['year'],reverse=True):
+    for number, row in enumerate(sorted(rows,key=lambda r:r['year'],reverse=True)):
         if row[category] not in allowed or type(row['year']) is not int:
             raise ValueError(f'Invalid {name} entry: {row}')
         year = row['year']
-        lines.append(item(year if year != last else '',render(row)))
+        body = render(row)
+        if name == 'publications':
+            body = r'\textbf{[' + str(len(rows) - number) + r']}\enspace ' + body
+        lines.append(item(year if year != last else '',body))
         last = year
     outputs[name] = '\n\n'.join(lines)
 fund, conf, roles = Counter(), Counter(), Counter()
