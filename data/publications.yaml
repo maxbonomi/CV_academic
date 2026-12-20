@@ -1,0 +1,1440 @@
+- year: 2026
+  authors:
+  - M. Marengo
+  - E. Chapeaublanc
+  - H. Ménager
+  - P. Gkeka
+  - M. Bonomi
+  title: 'HARIBOSS2: An Integrated Platform for RNA-Targeted Drug Design'
+  journal: Bioinformatics
+  doi: 10.64898/2026.09.07.749797
+  status: in_press
+
+- year: 2026
+  authors:
+  - A.B. Estelle
+  - V. Schnapka
+  - N. Bolik-Coulon
+  - M. Bonomi
+  - L. E. Kay
+  title: NMR-measured Per-residue Electrostatic Potentials Reveal the Importance of Arginine-Lysine Balance on the Conformational Ensemble of Disordered Histone H3 Tails in Nucleosome Core Particles
+  journal: J. Am. Chem. Soc.
+  volume: '148'
+  pages: '53777'
+  status: published
+
+- year: 2026
+  authors:
+  - A. M. Monzon
+  - H. Ghafouri
+  - X. A. Castro
+  - S. Khezrian
+  - M. C. Aspromonte
+  - K. Singla
+  - S. Barethiya
+  - P. Bernadó
+  - M. Bonomi
+  - J. Chen
+  - T. Cordeiro
+  - J. Cortés
+  - S. De Castro
+  - M. Feig
+  - J. D. Forman-Kay
+  - T. Head-Gordon
+  - A. Holehouse
+  - G. Janson
+  - K. Lindorff-Larsen
+  - Z. H. Liu
+  - S. Longhi
+  - M. Pajkos
+  - P. Robustelli
+  - S. Rodriguez
+  - V. Schnapka
+  - N. Sibille
+  - M. Vendruscolo
+  - S. C. E. Tosatto
+  title: 'PED in 2027: integrating experimental and predicted protein conformational ensembles at scale'
+  journal: Nucleic Acids Research
+  pages: gkag1048
+  status: published
+
+- year: 2026
+  authors:
+  - D. Fernandez-Martinez
+  - P. Deist
+  - T. I. Morozova
+  - Z. Zhang
+  - L. Nouchikian
+  - S. Goussard
+  - D. Nishiguchi
+  - M. Rey
+  - I. Gomperts Boneca
+  - Y. O. Tahara
+  - M. Miyata
+  - M. Bonomi
+  - J. Chamot-Rooke
+  - G. Duménil
+  title: In situ cross-linking mass spectrometry reveals a dynamic interaction network anchoring the PilQ secretin in the bacterial envelope
+  journal: bioRxiv
+  status: preprint
+
+- year: 2026
+  authors:
+  - D.-D. Vu
+  - S. Amhaz
+  - E. Lavagna
+  - E. Rakotomalala-lo
+  - V. Aera
+  - M.-A. Plamont
+  - A. Barducci
+  - Z. Gueroui
+  - M. Bonomi
+  title: De novo designed protein binders for programmable control of biomolecular condensates
+  journal: bioRxiv
+  doi: 10.64898/2026.12.18.775121
+  status: preprint
+
+- year: 2026
+  authors:
+  - V. Schnapka
+  - N. Portal
+  - M. Bonomi
+  title: Leveraging state-of-the-art AI structure predictors to generate atomic resolution ensembles of intrinsically disordered proteins
+  journal: bioRxiv
+  doi: 10.64898/2026.11.10.765624
+  status: preprint
+
+- year: 2026
+  authors:
+  - K. M. Silvey
+  - A. Raza
+  - T. Löhr
+  - C. Camilloni
+  - M. Bonomi
+  - M. Vendruscolo
+  - D. F. Hansen
+  - G. T. Heller
+  title: Monomeric Aβ40 and Aβ42 share similar solvation profiles but differ subtly in C-terminal structural propensity
+  journal: bioRxiv
+  doi: 10.64898/2026.12.11.771738
+  status: preprint
+
+- year: 2026
+  authors:
+  - A. Hospital
+  - M. Wieczór
+  - S. Aci-Sèche
+  - F. Battistini
+  - S. Behera
+  - A. Bellaïche
+  - D. Beltrán
+  - P. C. Biggin
+  - L. V. Bock
+  - M. Bonomi
+  - …
+  - M. Orozco
+  title: Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data
+  journal: WIREs Comput. Mol. Sci.
+  volume: '16'
+  pages: e70100
+  status: published
+
+- year: 2026
+  authors:
+  - S. Bosio
+  - V. Schnapka
+  - M. Bernetti
+  - M. Bonomi
+  - M. Masetti
+  title: Integrative ensemble modeling reveals RNA conformations targetable by small molecules
+  journal: J. Chem. Theory Comput.
+  doi: 10.1021/acs.jctc.6c01768
+  status: in_press
+
+- year: 2026
+  authors:
+  - N. Portal
+  - W. Karroucha
+  - V. Mallet
+  - M. Bonomi
+  title: 'Distodyn: Using Distograms to Learn Dynamic Protein Representations at Scale'
+  journal: ICLR 2027.
+  doi: 10.64898/2026.01.29.702509
+  status: in_press
+
+- year: 2026
+  authors:
+  - Y. Achat
+  - M. S. Prevost
+  - A. Mechaly
+  - M. Genera
+  - J-B. Colcombet-Cazenave
+  - A. Bezault
+  - J.-M. Winter
+  - C. Vénien-Bryan
+  - B. Raynal
+  - P. Lafaye
+  - P. England
+  - G. Ayme
+  - M. Bonomi
+  - L. Prézeau
+  - N. Wolff
+  title: Structural insights into the inactive state of the adhesion GPCR ADGRV1
+  journal: bioRxiv
+  doi: 10.64898/2026.03.05.709805
+  status: preprint
+
+- year: 2026
+  authors:
+  - B. Medel-Lacruz
+  - D. Aranda-García
+  - A. P. Patra
+  - T. M. Stepniewski
+  - A. Garcia-Recio
+  - M. Torrens-Fontanals
+  - F. Hagn
+  - M. Bonomi
+  - J. Mao
+  - J. Selent
+  title: Integrative Biophysical Illumination of the 3D GPCRome Dynamics
+  journal: Nat. Struct. Mol. Biol.
+  volume: '33'
+  pages: '1733'
+  status: published
+
+- year: 2026
+  authors:
+  - S. Sen
+  - S. E. Hoff
+  - T. I. Morozova
+  - V. Schnapka
+  - M. Bonomi
+  title: Advancing in silico drug design with Bayesian refinement of AlphaFold models
+  journal: J. Chem. Theory Comput.
+  volume: '22'
+  pages: '7407'
+  status: published
+
+- year: 2026
+  authors:
+  - V. Schnapka
+  - T. I. Morozova
+  - S. Sen
+  - M. Bonomi
+  title: Atomic resolution ensembles of intrinsically disordered proteins with Alphafold
+  journal: Nat. Commun.
+  volume: '17'
+  pages: '2399'
+  status: published
+
+- year: 2026
+  authors:
+  - D. Rapetti
+  - M. Bonomi
+  - C. Camilloni
+  - G. Bussi
+  - G. A. Tribello
+  title: 'Making PLUMED fly: a tutorial on optimizing performance'
+  journal: J. Phys. Chem. B.
+  volume: '130'
+  pages: '2504'
+  status: published
+
+- year: 2026
+  authors:
+  - S. A. Wankowicz
+  - M. Bonomi
+  title: From Possibility to Precision in Macromolecular Ensemble Prediction
+  journal: Nat. Methods
+  volume: '23'
+  pages: '1100'
+  status: published
+
+- year: 2025
+  authors:
+  - G. A. Tribello
+  - M. Bonomi
+  - G. Bussi
+  - C. Camilloni
+  - et al.
+  title: 'PLUMED Tutorials: a collaborative, community-driven learning ecosystem'
+  journal: J. Chem. Phys.
+  volume: '162'
+  pages: 092501
+  status: published
+
+- year: 2025
+  authors:
+  - R. Amaro
+  - J. Aqvist
+  - I. Bahar
+  - F. Battistini
+  - A. Bellaiche
+  - D. Beltran
+  - P.C. Biggin
+  - M. Bonomi
+  - '...'
+  - M. Orozco
+  title: The need to implement FAIR principles in biomolecular simulations
+  journal: Nat. Methods
+  volume: '22'
+  pages: '641'
+  status: published
+
+- year: 2025
+  authors:
+  - E. Posani
+  - P. Janoš
+  - D. Haack
+  - N. Toor
+  - M. Bonomi
+  - A. Magistrato
+  - G. Bussi
+  title: Ensemble refinement of mismodeled cryo-EM RNA structures using all-atom simulations
+  journal: Nat. Commun.
+  volume: '16'
+  pages: '4549'
+  status: published
+
+- year: 2025
+  authors:
+  - M. M. Barghash
+  - M. F. Mabanglo
+  - S. E. Hoff
+  - D. Brozdnychenko
+  - K. S. Wong
+  - G. Binepal
+  - P. Ip
+  - T. Furukawa
+  - H. Katayama
+  - V. Trudel
+  - J. Tan
+  - A. K. Yudin
+  - S. D. Gray-Owen
+  - S. Sakuda
+  - R. A. Batey
+  - S. Vahidi
+  - M. Bonomi
+  - W. A. Houry
+  title: Small Molecule Dysregulation of ClpP Activity via Bidirectional Allosteric Pathways
+  journal: Structure
+  volume: '33'
+  pages: '1700'
+  status: published
+
+- year: 2025
+  authors:
+  - J. Holoubek
+  - J. Salát
+  - M. Matkovic
+  - P. Bednář
+  - P. Novotný
+  - M. Hradilek
+  - T. Majerová
+  - E. Rosendal
+  - L. Eyer
+  - A. Fořtová
+  - M. Beránková
+  - L. Bell-Sakyi
+  - A. K. Överby
+  - A. Cavalli
+  - M. Bonomi
+  - F. A. Rey
+  - D. Růžek
+  title: Irreversible furin cleavage site exposure renders immature tick-borne flaviviruses fully infectious
+  journal: Nat. Commun.
+  volume: '16'
+  pages: '7491'
+  status: published
+
+- year: 2025
+  authors:
+  - K. Borthakur
+  - T. R. Sisk
+  - F. P. Panei
+  - M. Bonomi
+  - P. Robustelli
+  title: Determining accurate conformational ensembles of intrinsically disordered proteins at atomic resolution
+  journal: Nat. Commun.
+  volume: '16'
+  pages: '9036'
+  status: published
+
+- year: 2025
+  authors:
+  - E. Greene
+  - R. Muniz
+  - H. Yamamura
+  - S. E. Hoff
+  - P. Bajaj
+  - D. J. Lee
+  - E. M. Thompson
+  - A. Arada
+  - G. M. Lee
+  - M. Bonomi
+  - J. M. Kollman
+  - J. S. Fraser
+  title: Product-stabilized filamentation by human glutamine synthetase allosterically tunes metabolic activity
+  journal: eLife
+  pages: 14:RP108336
+  status: published
+
+- year: 2025
+  authors:
+  - C. Léger
+  - S. E. Hoff
+  - G. Scilironi
+  - A. Abettan
+  - R. Shestha
+  - J. Frangieh
+  - V. Deruelle
+  - N. Carvalho
+  - D. Raoux-Barbot
+  - N. Duclert-Savatier
+  - B. Bardiaux
+  - S. Brier
+  - F. Bontems
+  - G. Pehau-Arnaudet
+  - D. Ladant
+  - L. Monticelli
+  - M. Bonomi
+  - A. Chenal
+  title: Post-translational acylation drives folding and activity of the CyaA bacterial toxin
+  journal: bioRxiv
+  doi: 10.1101/2025.09.11.673628
+  status: preprint
+
+- year: 2024
+  authors:
+  - F.P. Panei
+  - P. Gkeka
+  - M. Bonomi
+  title: Identifying small-molecules binding sites in RNA conformational ensembles with SHAMAN
+  journal: Nat. Commun.
+  volume: '15'
+  pages: '5725'
+  status: published
+
+- year: 2024
+  authors:
+  - S.E. Hoff
+  - M. Zinke
+  - N. Izadi-Pruneyre
+  - M. Bonomi
+  title: 'Bonds and Bytes: the Odyssey of Structural Biology'
+  journal: Curr. Opin. Struct. Biol.
+  volume: '84'
+  pages: '102746'
+  status: published
+
+- year: 2024
+  authors:
+  - S.E. Hoff
+  - F.E. Thomasen
+  - K. Lindorff-Larsen
+  - M. Bonomi
+  title: Accurate model and ensemble refinement using cryo-electron microscopy maps and Bayesian inference
+  journal: PLoS Comput. Biol.
+  volume: '20'
+  pages: e1012180
+  status: published
+
+- year: 2024
+  authors:
+  - G. Bussi
+  - M. Bonomi
+  - P. Gkeka
+  - M. Sattler
+  - H.M. Al-Hashimi
+  - P. Auffinger
+  - M. Duca
+  - Y. Foricher
+  - D. Incarnato
+  - A.N. Jones
+  - S. Kirmizialtin
+  - M. Krepl
+  - M. Orozco
+  - G. Palermo
+  - S. Pasquali
+  - L. Salmon
+  - H. Schwalbe
+  - E. Westhof
+  - M. Zacharias
+  title: RNA dynamics from experimental and computational approaches
+  journal: Structure
+  volume: '32'
+  pages: '1281'
+  status: published
+
+- year: 2023
+  authors:
+  - V.M.S. Kjaer
+  - T.M. Stępniewski
+  - B. Medel-Lacruz
+  - L. Reinmuth
+  - M. Ciba
+  - E.R. Ulven
+  - M. Bonomi
+  - J. Selent
+  - M.M. Rosenkilde
+  title: Ligand entry pathways control the chemical space recognized by GPR183
+  journal: Chemical Science
+  volume: '14'
+  pages: '10671'
+  status: published
+
+- year: 2023
+  authors:
+  - S. Temmam
+  - T.C. Tu
+  - B. Regnault
+  - M. Bonomi
+  - D. Chrétien
+  - L. Vendramini
+  - T.N. Duong
+  - T.V. Phong
+  - N.T. Yen
+  - H.N. Anh
+  - T.H. Son
+  - P.T. Anh
+  - F. Amara
+  - T. Bigot
+  - S. Munier
+  - V.D. Thong
+  - S. Van der Werf
+  - V.S. Nam
+  - M. Eloit
+  title: 'Genotype and phenotype characterization of Rhinolophus thomasi sarbecoviruses from Vietnam: implications for coronavirus emergence'
+  journal: Viruses
+  volume: '15'
+  pages: '1897'
+  status: published
+
+- year: 2023
+  authors:
+  - S. Temmam
+  - X. Montagutelli
+  - C. Herate
+  - F. Donati
+  - B. Regnault
+  - M. Attia
+  - E. Baquero Salazar
+  - D. Chretien
+  - L. Conquet
+  - G. Jouvion
+  - J. Pipoli Da Fonseca
+  - T. Cokelaer
+  - F. Amara
+  - F. Relouzat
+  - T. Naninck
+  - J. Lemaitre
+  - N. Derreudre-Bosquet
+  - Q. Pascal
+  - M. Bonomi
+  - T. Bigot
+  - S. Munier
+  - F. Rey
+  - R. Le Grand
+  - S. van der Werf
+  - M. Eloit
+  title: SARS-CoV-2-related bat virus behavior in human-relevant models sheds light on the origin of COVID-19
+  journal: EMBO Reports
+  pages: e56055
+  status: published
+
+- year: 2023
+  authors:
+  - J. Kende
+  - M. Bonomi
+  - S. Temmam
+  - B. Regnault
+  - P. Perot
+  - M. Eloit
+  - T. Bigot
+  title: Virus Pop - expanding viral databases by protein sequence simulation
+  journal: Viruses
+  volume: '15'
+  pages: '1227'
+  status: published
+
+- year: 2023
+  authors:
+  - R. Appadurai
+  - J. Krishna
+  - M. Bonomi
+  - P. Robustelli
+  - A. Srivastava
+  title: Clustering heterogenous ensembles of intrinsically disordered proteins with t-distributed stochastic neighbor embedding
+  journal: J. Chem. Theory Comput.
+  volume: '19'
+  pages: '4711'
+  status: published
+
+- year: 2023
+  authors:
+  - Z.F. Brotzakis
+  - T. Löhr
+  - S. Truong
+  - S.E. Hoff
+  - M. Bonomi
+  - M. Vendruscolo
+  title: Determination of the structure and dynamics of the fuzzy coat of an amyloid fibril of IAPP using cryo-electron microscopy
+  journal: Biochemistry
+  volume: '62'
+  pages: '2407'
+  status: published
+
+- year: 2022
+  authors:
+  - A. Schlessinger
+  - M. Bonomi
+  title: 'Artificial Intelligence: Exploring the conformational diversity of proteins'
+  journal: eLife
+  volume: '11'
+  pages: e78549
+  status: published
+
+- year: 2022
+  authors:
+  - K. Hutchinson
+  - D. Buitrago Silva
+  - J. Bohlke
+  - C. Clausen
+  - A.A. Thomas
+  - M. Bonomi
+  - A. Schlessinger
+  title: Describing Inhibitor Specificity for the Amino Acid Transporter LAT1 from Metainference Simulations
+  journal: Biophys. J.
+  volume: '121'
+  pages: '4476'
+  status: published
+
+- year: 2022
+  authors:
+  - F.P. Panei
+  - R. Torchet
+  - H. Menager
+  - P. Gkeka
+  - M. Bonomi
+  title: 'HARIBOSS: a curated database of RNA-small molecules structures to aid rational drug design'
+  journal: Bioinformatics
+  volume: '38'
+  pages: '4185'
+  status: published
+
+- year: 2022
+  authors:
+  - S. Temmam★
+  - K. Vongphayloth★
+  - E. Baquero Salazar★
+  - S. Munier★
+  - M. Bonomi★
+  - et al.
+  title: Discovery of bat coronaviruses close to SARS-CoV-2 and infectious for human cells
+  journal: Nature
+  volume: '604'
+  pages: '330'
+  status: published
+
+- year: 2021
+  authors:
+  - R.-A. A. Garibsingh
+  - E. Ndaru
+  - A. A. Garaeva
+  - Y. Shi
+  - L. Zielewicz
+  - M. Bonomi
+  - D. J. Slotboom
+  - C. Paulino
+  - C. Grewer
+  - A. Schlessinger
+  title: Rational design of ASCT2 inhibitors using an integrated experimental-computational approach
+  journal: Proc. Natl. Acad. Sci. USA
+  volume: '118'
+  pages: e2104093118
+  status: published
+
+- year: 2021
+  authors:
+  - M. Fortino
+  - C. Cozza
+  - M. Bonomi
+  - A. Pietropaolo
+  title: Multi-replica biased sampling for photoisomerization processes in conjugated polymers
+  journal: J. Chem. Phys.
+  volume: '154'
+  pages: '174108'
+  status: published
+
+- year: 2021
+  authors:
+  - M. Topf
+  - E. Rosta
+  - G. R. Bowman
+  - M. Bonomi
+  title: 'Editorial: Experiments and simulations: a pas de deux to unravel biological function'
+  journal: Front. Mol. Biosci.
+  volume: '8'
+  pages: '799406'
+  status: published
+
+- year: 2020
+  authors:
+  - G. T. Heller
+  - F. A. Aprile
+  - T. C. T. Michaels
+  - R. Limbocker
+  - M. Perni
+  - F. S. Ruggeri
+  - B. Mannini
+  - T. Löhr
+  - M. Bonomi
+  - A. De Simone
+  - I. C. Felli
+  - R. Pierattelli
+  - T. P. J. Knowles
+  - C. M. Dobson
+  - M. Vendruscolo
+  title: Small molecule sequestration of amyloid-β as a drug discovery strategy for Alzheimer's disease
+  journal: Sci. Adv.
+  volume: '6'
+  pages: eabb5924
+  status: published
+
+- year: 2020
+  authors:
+  - J. S. Fraser
+  - K. Lindorff-Larsen
+  - M. Bonomi
+  title: What will computational modeling approaches have to say in the era of atomistic cryo-EM data?
+  journal: J. Chem. Inf. Model.
+  volume: '60'
+  pages: '2410'
+  status: published
+
+- year: 2019
+  authors:
+  - M. Bonomi
+  - S. Hanot
+  - C. Greenberg
+  - A. Sali
+  - M. Nilges
+  - M. Vendruscolo
+  - R. Pellarin
+  title: Bayesian weighing of electron cryo-microscopy data for integrative structural modeling
+  journal: Structure
+  volume: '27'
+  pages: '175'
+  status: published
+
+- year: 2019
+  authors:
+  - T. Löhr
+  - C. Camilloni
+  - M. Bonomi
+  - M. Vendruscolo
+  title: A practical guide to the simultaneous determination of protein structure and dynamics using metainference
+  journal: Biomolecular Simulations
+  pages: '313'
+  status: published
+
+- year: 2019
+  authors:
+  - M. Bonomi
+  - C. Camilloni
+  - Eds
+  title: 'Biomolecular Simulations: Methods and Protocols'
+  journal: Methods in Molecular Biology
+  volume: '2022'
+  doi: 10.1007/978-1-4939-9608-7
+  status: published
+
+- year: 2019
+  authors:
+  - M. Bonomi
+  - M. Vendruscolo
+  title: Determination of protein structural ensembles using cryo-electron microscopy
+  journal: Curr. Opin. Struct. Biol.
+  volume: '56'
+  pages: '37'
+  status: published
+
+- year: 2019
+  authors:
+  - E. L. Buckle
+  - A. Prakash
+  - M. Bonomi
+  - J. Sampath
+  - J. Pfaendtner
+  - G. P. Drobny
+  title: A Solid-State NMR and MD Study of the Structure of the Statherin Mutant SNa15 on Mineral Surfaces
+  journal: J. Am. Chem. Soc.
+  volume: '141'
+  pages: '1998'
+  status: published
+
+- year: 2019
+  authors:
+  - L. Eshun-Wilson
+  - R. Zhang
+  - D. Portran
+  - M. Nachury
+  - D. Toso
+  - T. Löhr
+  - M. Vendruscolo
+  - M. Bonomi
+  - J. S. Fraser
+  - E. Nogales
+  title: Effects of α-tubulin acetylation on microtubule structure and stability
+  journal: Proc. Natl. Acad. Sci. USA
+  volume: '116'
+  pages: '10366'
+  status: published
+
+- year: 2019
+  authors:
+  - The PLUMED consortium
+  title: Promoting transparency and reproducibility in enhanced molecular simulations
+  journal: Nat. Methods
+  volume: '16'
+  pages: '670'
+  status: published
+
+- year: 2018
+  authors:
+  - B. Webb
+  - S. Viswanath
+  - M. Bonomi
+  - R. Pellarin
+  - C. H. Greenberg
+  - D. Saltzberg
+  - A. Sali
+  title: Integrative structure modeling with the Integrative Modeling Platform
+  journal: Protein Sci.
+  volume: '27'
+  pages: '245'
+  status: published
+
+- year: 2018
+  authors:
+  - M. Bonomi
+  - R. Pellarin
+  - M. Vendruscolo
+  title: Simultaneous determination of protein structure and dynamics using cryo-electron microscopy
+  journal: Biophys. J.
+  volume: '114'
+  pages: '1604'
+  status: published
+
+- year: 2018
+  authors:
+  - R. Rangan
+  - M. Bonomi
+  - G. T. Heller
+  - A. Cesari
+  - G. Bussi
+  - M. Vendruscolo
+  title: 'Determination of Structural Ensembles of Proteins: Restraining vs Reweighting'
+  journal: J. Chem. Theory Comput.
+  volume: '14'
+  pages: '6632'
+  status: published
+
+- year: 2018
+  authors:
+  - C. Cozza
+  - M. Bonomi
+  - A. Pietropaolo
+  title: A versatile computational strategy to characterize the free-energy landscape of excited states in oligofluorenes
+  journal: J. Chem. Theory Comput.
+  volume: '14'
+  pages: '5441'
+  status: published
+
+- year: 2018
+  authors:
+  - A. Prakash
+  - C. D. Fu
+  - M. Bonomi
+  - J. Pfaendtner
+  title: Biasing Smarter, Not Harder, By Partitioning Collective Variables Into Families in Parallel Bias Metadynamics
+  journal: J. Chem. Theory Comput.
+  volume: '14'
+  pages: '4985'
+  status: published
+
+- year: 2018
+  authors:
+  - S. Vahidi
+  - Z. A. Ripstein
+  - M. Bonomi
+  - T. Yuwen
+  - M. F. Mabanglo
+  - J. B. Juravsky
+  - A. Velyvis
+  - W. A. Houry
+  - M. Vendruscolo
+  - J. L. Rubinstein
+  - L. E. Kay
+  title: Inhibition of the ClpP protease via perturbation of a novel N-terminal conformational switch
+  journal: Proc. Natl. Acad. Sci. USA
+  volume: '115'
+  pages: E6447
+  status: published
+
+- year: 2018
+  authors:
+  - G. T. Heller
+  - M. Bonomi
+  - M. Vendruscolo
+  title: Structural Ensemble Modulation upon Small-Molecule Binding to Disordered Proteins
+  journal: J. Mol. Biol.
+  volume: '430'
+  pages: '2288'
+  status: published
+
+- year: 2017
+  authors:
+  - M. Bonomi
+  - G. T. Heller
+  - C. Camilloni
+  - M. Vendruscolo
+  title: Principles of protein structural ensemble determination
+  journal: Curr. Opin. Struct. Biol.
+  volume: '42'
+  pages: '106'
+  status: published
+
+- year: 2017
+  authors:
+  - P. Sormanni
+  - D. Piovesan
+  - G. T. Heller
+  - M. Bonomi
+  - P. Kukic
+  - C. Camilloni
+  - M. Fuxreiter
+  - Z. Dosztanyi
+  - R. Pappu
+  - M.M. Babu
+  - S. Longhi
+  - P. Tompa
+  - A.K. Dunker
+  - V.N. Uversky
+  - S.C.E. Tosatto
+  - M. Vendruscolo
+  title: Simultaneous quantification of protein order and disorder using NMR spectroscopy
+  journal: Nat. Chem. Biol.
+  volume: '13'
+  pages: '339'
+  status: published
+
+- year: 2017
+  authors:
+  - G. T. Heller
+  - F. A. Aprile
+  - M. Bonomi
+  - C. Camilloni
+  - A. De Simone
+  - M. Vendruscolo
+  title: Sequence Specificity in the Entropy-Driven Binding of a Small Molecule and a Disordered Peptide
+  journal: J. Mol. Biol.
+  volume: '429'
+  pages: '2772'
+  status: published
+
+- year: 2017
+  authors:
+  - S. Viswanath★
+  - M. Bonomi★
+  - S.J. Kim
+  - V.A. Klenchin
+  - K.C. Taylor
+  - K.C. Yabut
+  - N.T. Umbreit
+  - H.A. Van Epps
+  - J. Meehl
+  - M.H. Jones
+  - D. Russel
+  - J.A. Velazquez-Muriel
+  - M. Winey
+  - I. Rayment
+  - T.N. Davis
+  - A. Sali
+  - E.G. Muller
+  title: The molecular architecture of the yeast spindle pole body core determined by Bayesian integrative modeling
+  journal: Mol. Biol. Cell.
+  volume: '28'
+  pages: '3298'
+  status: published
+
+- year: 2016
+  authors:
+  - M. Bonomi
+  - C. Camilloni
+  title: Integrative structural and dynamical biology with PLUMED-ISDB
+  journal: Bioinformatics
+  volume: '33'
+  publication_year: 2017
+  pages: '3999'
+  status: published
+
+- year: 2016
+  authors:
+  - M. Bonomi
+  - C. Camilloni
+  - A. Cavalli
+  - M. Vendruscolo
+  title: 'Metainference: a Bayesian inference method for heterogeneous systems'
+  journal: Sci. Adv.
+  volume: '2'
+  pages: e1501177
+  status: published
+
+- year: 2016
+  authors:
+  - J. Yang
+  - M. Bonomi
+  - C. Calero
+  - J. Marti
+  title: Free Energy Landscapes of Sodium Ions Bound to DMPC-Cholesterol Membrane Surfaces at Infinite Dilution
+  journal: Phys. Chem. Chem. Phys.
+  volume: '18'
+  pages: '9036'
+  status: published
+
+- year: 2016
+  authors:
+  - M. Bonomi
+  - C. Camilloni
+  - M. Vendruscolo
+  title: 'Metadynamic metainference: Enhanced sampling of the metainference ensemble using metadynamics'
+  journal: Sci. Rep.
+  volume: '6'
+  pages: '31232'
+  status: published
+
+- year: 2015
+  authors:
+  - A. Barducci
+  - J. Pfaendtner
+  - M. Bonomi
+  title: Tackling sampling challenges in biomolecular simulations
+  journal: Molecular Modeling of Proteins II Ed.
+  pages: '151'
+  status: published
+
+- year: 2015
+  authors:
+  - F. Palazzesi
+  - M. Prakash
+  - M. Bonomi
+  - A. Barducci
+  title: Accuracy of current all-atom force fields in modeling protein disordered states
+  journal: J. Chem. Theory Comput.
+  volume: '11'
+  pages: '2'
+  status: published
+
+- year: 2015
+  authors:
+  - C. Colas
+  - C. Grewer
+  - N.J. Otte
+  - A. Gameiro
+  - T. Albers
+  - K. Singh
+  - H. Shere
+  - M. Bonomi
+  - J. Holst
+  - A. Schlessinger
+  title: Ligand discovery for the Alanine-Serine-Cysteine transporter (ASCT2, SLC1A5) from homology modeling and virtual screening
+  journal: PLoS Comput. Biol.
+  volume: '11'
+  pages: e1004477
+  status: published
+
+- year: 2015
+  authors:
+  - A. Zelter
+  - M. Bonomi
+  - M.R. Hoopman
+  - R. Johnson
+  - J. Kim
+  - M. Riffle
+  - N.T. Umbreit
+  - J.J. Moresco
+  - J.R. Yates III
+  - M.J. MacCoss
+  - R.L. Moritz
+  - T.N. Davis
+  title: The molecular architecture of the Dam1 kinetochore complex is defined by cross-linking based structural modeling
+  journal: Nat. Commun.
+  volume: '6'
+  pages: '8673'
+  status: published
+
+- year: 2015
+  authors:
+  - A.R. Choudhury
+  - E. Sikorska
+  - J. van den Boom
+  - P. Bayer
+  - S. Zuperl
+  - L. Popenda
+  - K. Szutkowski
+  - S. Jurga
+  - M. Bonomi
+  - A. Sali
+  - I. Zhukov
+  - S. Passamonti
+  - M. Novic
+  title: Structural model of the Bilitranslocase transmembrane domain supported by NMR and FRET data
+  journal: PLoS ONE
+  volume: '10'
+  pages: e0135455
+  status: published
+
+- year: 2015
+  authors:
+  - J. Yang
+  - C. Calero
+  - M. Bonomi
+  - J. Marti
+  title: Specific Ion Binding at Phospholipid Membrane Surfaces
+  journal: J. Chem. Theory Comput.
+  volume: '11'
+  pages: '4495'
+  status: published
+
+- year: 2015
+  authors:
+  - J. Pfaendtner
+  - M. Bonomi
+  title: Efficient sampling of high-dimensional free-energy landscapes with Parallel Bias Metadynamics
+  journal: J. Chem. Theory Comput.
+  volume: '11'
+  pages: '5062'
+  status: published
+
+- year: 2014
+  authors:
+  - M. Bonomi
+  - R. Pellarin
+  - S.J. Kim
+  - D. Russel
+  - B.A. Sundin
+  - M. Riffle
+  - D. Jaschob
+  - R. Ramsden
+  - T.N. Davis
+  - E.G.D. Muller
+  - A. Sali
+  title: Determining protein complex structures based on a Bayesian modeling of in vivo FRET data
+  journal: Mol. Cell. Proteomics
+  volume: '13'
+  pages: '2812'
+  status: published
+
+- year: 2014
+  authors:
+  - B. Webb
+  - K. Lasker
+  - J. Velazquez-Muriel
+  - D. Schneidman-Duhovny
+  - R. Pellarin
+  - M. Bonomi
+  - C. Greenberg
+  - B. Raveh
+  - E. Tjioe
+  - D. Russel
+  - A. Sali
+  title: Modeling of proteins and their assemblies with the Integrative Modeling Platform
+  journal: Structural Genomics, Methods in Molecular Biology
+  volume: '1091'
+  pages: '277'
+  status: published
+
+- year: 2014
+  authors:
+  - G. Tribello
+  - M. Bonomi
+  - D. Branduardi
+  - C. Camilloni
+  - G. Bussi
+  title: 'PLUMED 2: New feathers for an old bird'
+  journal: Comp. Phys. Comm.
+  volume: '185'
+  pages: '604'
+  status: published
+
+- year: 2014
+  authors:
+  - L.X. Peng
+  - M.T. Hsu
+  - M. Bonomi
+  - D.A. Agard
+  - M.P. Jacobson
+  title: The free energy profile of tubulin straight-bent conformational changes, with implications for microtubule assembly and drug discovery
+  journal: PLoS Comput. Biol.
+  volume: '10'
+  pages: e1003464
+  status: published
+
+- year: 2014
+  authors:
+  - T.O. Street
+  - X. Zeng
+  - R. Pellarin
+  - M. Bonomi
+  - A. Sali
+  - M.J.S. Kelly
+  - F. Chu
+  - D.A. Agard
+  title: Elucidating the mechanism of substrate recognition by the Hsp90 molecular chaperone
+  journal: J. Mol. Biol.
+  volume: '426'
+  pages: '2393'
+  status: published
+
+- year: 2014
+  authors:
+  - K.S. Molnar
+  - M. Bonomi
+  - R. Pellarin
+  - G.D. Clinthorne
+  - G. Gonzalez
+  - S.D. Goldberg
+  - A. Sali
+  - W.F. DeGrado
+  title: Cys-scanning Disulfide crosslinking and Bayesian modeling probe the transmembrane signaling mechanism of the histidine kinase, PhoQ
+  journal: Structure
+  volume: '22'
+  pages: '1239'
+  status: published
+
+- year: 2013
+  authors:
+  - B.P. Pedersen
+  - H. Kumar
+  - A.B. Waight
+  - A.J. Risenmay
+  - Z. Roe-Zurz
+  - B.H. Chau
+  - A. Schlessinger
+  - M. Bonomi
+  - W. Harries
+  - A. Sali
+  - A.K. Johri
+  - R.M. Stroud
+  title: Crystal structure of a eukaryotic phosphate transporter
+  journal: Nature
+  volume: '496'
+  pages: '533'
+  status: published
+
+- year: 2013
+  authors:
+  - V. Limongelli
+  - M. Bonomi
+  - M. Parrinello
+  title: Funnel-Metadynamics as Accurate Binding Free-Energy Method
+  journal: Proc. Natl. Acad. Sci. USA
+  volume: '110'
+  pages: '6358'
+  status: published
+
+- year: 2013
+  authors:
+  - A.B. Waight
+  - B.P. Pedersen
+  - A. Schlessinger
+  - M. Bonomi
+  - B.H. Chau
+  - Z. Roe-Zurz
+  - A.J. Risenmay
+  - A. Sali
+  - R.M. Stroud
+  title: Structural Basis for Alternating Access of a Eukaryotic Calcium/Proton Exchanger
+  journal: Nature
+  volume: '499'
+  pages: '107'
+  status: published
+
+- year: 2013
+  authors:
+  - A. Barducci
+  - M. Bonomi
+  - M. Prakash
+  - M. Parrinello
+  title: Free-energy landscape of protein oligomerization from atomistic simulations
+  journal: Proc. Natl. Acad. Sci. USA.
+  volume: '110'
+  pages: E4708
+  status: published
+
+- year: 2012
+  authors:
+  - A. Schlessinger
+  - M.B. Wittwer
+  - A. Dahlin
+  - N. Khuri
+  - M. Bonomi
+  - H. Fan
+  - K. M. Giacomini
+  - A. Sali
+  title: High selectivity of the γ-Aminobutyric acid (GABA) transporter 2 (GAT-2, SLC6A13) revealed by structure-based approach
+  journal: J. Biol. Chem.
+  volume: '287'
+  pages: '37745'
+  status: published
+
+- year: 2012
+  authors:
+  - M. Deighan
+  - M. Bonomi
+  - J. Pfaendtner
+  title: Efficient Simulation of Explicitly Solvated Proteins In The Well-Tempered Ensemble
+  journal: J. Chem. Theory Comput.
+  volume: '8'
+  pages: '2189'
+  status: published
+
+- year: 2011
+  authors:
+  - A. Barducci
+  - M. Bonomi
+  - M. Parrinello
+  title: Metadynamics
+  journal: WIREs Comput. Mol. Sci.
+  volume: '1'
+  pages: '826'
+  status: published
+
+- year: 2011
+  authors:
+  - A. Pietropaolo
+  - D. Branduardi
+  - M. Bonomi
+  - M. Parrinello
+  title: A chirality based metric for free-energy calculations in biomolecular systems
+  journal: J. Comp. Chem.
+  volume: '32'
+  pages: '2627'
+  status: published
+
+- year: 2011
+  authors:
+  - A. Barducci★
+  - M. Bonomi★
+  - P. Derreumaux
+  title: Assessing the quality of the OPEP coarse-grained force field
+  journal: J. Chem. Theory Comput.
+  volume: '7'
+  pages: '1928'
+  status: published
+
+- year: 2010
+  authors:
+  - M. Bonomi
+  - A. Barducci
+  - F.L. Gervasio
+  - M. Parrinello
+  title: Multiple routes and milestones in the folding of HIV--1 protease monomer
+  journal: PLoS ONE
+  volume: '5'
+  pages: e13208
+  status: published
+
+- year: 2010
+  authors:
+  - V. Limongelli
+  - M. Bonomi
+  - L. Marinelli
+  - F.L. Gervasio
+  - A. Cavalli
+  - E. Novellino
+  - M. Parrinello
+  title: The molecular basis of cyclooxygenase enzymes (COXs) selective inhibition
+  journal: Proc. Natl. Acad. Sci. USA
+  volume: '107'
+  pages: '5411'
+  status: published
+
+- year: 2010
+  authors:
+  - A. Barducci
+  - M. Bonomi
+  - M. Parrinello
+  title: Linking well-tempered metadynamics simulations with experiments
+  journal: Biophys. J.
+  volume: '98'
+  pages: L44
+  status: published
+
+- year: 2010
+  authors:
+  - M. Bonomi
+  - M. Parrinello
+  title: Enhanced sampling in the well-tempered ensemble
+  journal: Phys. Rev. Lett.
+  volume: '104'
+  pages: '190601'
+  status: published
+
+- year: 2009
+  authors:
+  - M. Bonomi
+  - A. Barducci
+  - M. Parrinello
+  title: Reconstructing the equilibrium Boltzmann distribution from well-tempered metadynamics
+  journal: J. Comp. Chem.
+  volume: '30'
+  pages: '1615'
+  status: published
+
+- year: 2009
+  authors:
+  - M. Bonomi
+  - D. Branduardi
+  - G. Bussi
+  - C. Camilloni
+  - D. Provasi
+  - P. Raiteri
+  - D. Donadio
+  - F. Marinelli
+  - F. Pietrucci
+  - R.A. Broglia
+  - M. Parrinello
+  title: 'PLUMED: a portable plugin for free-energy calculations with molecular dynamics'
+  journal: Comp. Phys. Comm.
+  volume: '180'
+  pages: '1961'
+  status: published
+
+- year: 2008
+  authors:
+  - M. Bonomi
+  - D. Branduardi
+  - F.L. Gervasio
+  - M. Parrinello
+  title: The Unfolded Ensemble and Folding Mechanism of the C-Terminal GB1 β-Hairpin
+  journal: J. Am. Chem. Soc.
+  volume: '130'
+  pages: '13938'
+  status: published
+  notes: Article selected by Chimia for the column “Swiss Science Concentrates”. Chimia 62 (2008) 980.
+
+- year: 2007
+  authors:
+  - M. Bonomi
+  - F.L. Gervasio
+  - G. Tiana
+  - D. Provasi
+  - R.A. Broglia
+  - M. Parrinello
+  title: Insights into the folding inhibition of HIV-1 Protease by a small peptide
+  journal: Biophys. J.
+  volume: '93'
+  pages: '2813'
+  status: published

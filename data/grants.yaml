@@ -1,0 +1,111 @@
+- years: 2027-2030
+  agency: ANRS Maladies infectieuses émergentes
+  project: PEPR MIE
+  lab_amount: 312000
+  total_amount: 1540605
+  currency: EUR
+  role: co-PI
+
+- years: 2026-2027
+  agency: Institut Pasteur
+  project: Programme Flash MATURATION
+  lab_amount: 20000
+  total_amount: 40000
+  currency: EUR
+  role: PI
+
+- years: 2025-2029
+  agency: Agence Nationale de la Recherche - France 2030
+  project: PRAIRIE-PSAI Matching Funds
+  lab_amount: 84000
+  total_amount: 84000
+  currency: EUR
+  role: PI
+
+- years: 2025-2029
+  agency: Horizon Marie Skłodowska-Curie Actions
+  project: Intrinsically Disordered Proteins worldwide staff and data EXchange for Ensembles and Curation
+  lab_amount: 100200
+  total_amount: 831660
+  currency: EUR
+  role: co-PI
+
+- years: 2025-2028
+  agency: Association Nationale de la Recherche et de la Technologie - CIFRE
+  project: Molecular modeling and machine learning approaches for the discovery of RNA splicing modulators
+  lab_amount: 225000
+  total_amount: 225000
+  currency: EUR
+  role: PI
+
+- years: 2025-2027
+  agency: Fondation pour la Recherche Médicale - FRM
+  project: Postdoctoral fellowship
+  lab_amount: 159000
+  total_amount: 159000
+  currency: EUR
+  role: PI
+
+- years: 2025-2028
+  agency: Novo Nordisk Fonden
+  project: RECRUIT Sabbatical Grants 2024
+  lab_amount: 600000
+  total_amount: 600000
+  currency: DKK
+  role: PI
+
+- years: 2025-2027
+  agency: Agence nationale de la recherche - PRC
+  project: Structure and regulation of ADGRV1, a G protein coupled-receptor related to deafness
+  lab_amount: 169000
+  total_amount: 632849
+  currency: EUR
+  role: co-PI
+
+- years: 2023-2028
+  agency: European Research Council - Consolidator Grant
+  project: Integrative, AI-aided Inference of Protein Structure and Dynamics
+  lab_amount: 2932775
+  total_amount: 2932775
+  currency: EUR
+  role: PI
+
+- years: 2022-2024
+  agency: Agence Nationale de la Recherche - PRC
+  project: Identifying SARS-CoV-2-like and other coronaviruses able to infect humans in bats
+  lab_amount: 52000
+  total_amount: 530000
+  currency: EUR
+  role: co-PI
+
+- years: 2022-2024
+  agency: Institut Pasteur - PTR
+  project: Optimizing CyaA translocation for its use in biotechnological applications
+  lab_amount: 30000
+  total_amount: 250000
+  currency: EUR
+  role: co-PI
+
+- years: 2022-2025
+  agency: Association Nationale de la Recherche et de la Technologie - CIFRE
+  project: Fab-oulous improvements for cryo-EM
+  lab_amount: 195000
+  total_amount: 195000
+  currency: EUR
+  role: PI
+
+- years: 2021-2025
+  agency: Agence Nationale de la Recherche - JCJC
+  project: Integrative modelling of protein structure and dynamics with cryo-EM
+  lab_amount: 292869
+  total_amount: 292869
+  currency: EUR
+  role: PI
+
+- years: 2021-2024
+  agency: Association Nationale de la Recherche et de la Technologie - CIFRE
+  project: Structure prediction, binding site detection and small molecule virtual screening on RNA
+  lab_amount: 165000
+  total_amount: 165000
+  currency: EUR
+  role: PI

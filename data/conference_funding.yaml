@@ -1,0 +1,48 @@
+- year: 2026
+  agency: EMBO
+  event: Lecture Course ``AI-Driven Approaches in Structural Biology''
+  amount: 42500
+  currency: EUR
+  role: co-PI
+
+- year: 2024
+  agency: CECAM
+  event: 'Flagship Workshop: Integrative and multiscale modelling approaches to llluminate CryoEM/ET data'
+  amount: 15000
+  currency: EUR
+  role: co-PI
+
+- year: 2022
+  agency: CECAM
+  event: 'Flagship Workshop: RNA dynamics from experimental and computational approaches'
+  amount: 16000
+  currency: EUR
+  role: PI
+
+- year: 2022
+  agency: CECAM
+  event: 'Flagship School: Enhanced sampling methods with PLUMED'
+  amount: 20000
+  currency: CHF
+  role: PI
+
+- year: 2021
+  agency: CECAM
+  event: 'Flagship Workshop: 20 years of Metadynamics'
+  amount: 20000
+  currency: CHF
+  role: PI
+
+- year: 2018
+  agency: CECAM
+  event: 'Flagship School: Open source software for enhanced-sampling simulations'
+  amount: 20000
+  currency: CHF
+  role: PI
+
+- year: 2014
+  agency: CECAM
+  event: 'Flagship School: Enhancing molecular simulations with PLUMED'
+  amount: 15800
+  currency: EUR
+  role: PI

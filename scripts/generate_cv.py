@@ -1,0 +1,89 @@
+#!/usr/bin/env python3
+from pathlib import Path
+from collections import Counter
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'generated'
+OUT.mkdir(exist_ok=True)
+
+def load(name):
+    rows = yaml.safe_load((ROOT / 'data' / (name + '.yaml')).read_text())
+    if not isinstance(rows, list):
+        raise ValueError(f'{name}: expected a list')
+    return rows
+
+def write(name, text):
+    (OUT / (name + '.tex')).write_text('% Generated; do not edit.\n' + text + '\n')
+
+def item(year, body):
+    return r'\ecvitem{' + str(year) + '}{' + body + '}'
+
+def money(amount, currency):
+    return r'\cvmoney{' + str(amount) + '}{' + currency + '}'
+
+def amount(row, key):
+    value = row[key]
+    if type(value) is not int or value < 0:
+        raise ValueError(f'Invalid {key}: {value}')
+    return value
+
+p, g, c, t = (load(n) for n in ('publications','grants','conference_funding','talks'))
+outputs = {}
+def esc(value):
+    mapping = {'&':r'\&','%':r'\%','#':r'\#','_':r'\_','$':r'\$', '{':r'\{','}':r'\}', '\\':r'\textbackslash{}','~':r'\textasciitilde{}','^':r'\textasciicircum{}','β':r'$\beta$','α':r'$\alpha$','γ':r'$\gamma$','★':r'$^\star$'}
+    return ''.join(mapping.get(ch,ch) for ch in str(value))
+
+def publication(row):
+    authors = ', '.join(r'\textbf{'+esc(a)+'}' if a.rstrip('★') == 'M. Bonomi' else esc(a) for a in row['authors'])
+    if not authors.endswith('.'): authors += '.'
+    journal = esc(row['journal'])
+    if row.get('volume'): journal += ' '+esc(row['volume'])
+    if row['status']=='in_press': journal += ' In press'
+    journal += ' ('+str(row.get('publication_year',row['year']))+')'
+    if row.get('pages'): journal += ' '+esc(row['pages'])
+    if row.get('doi'):
+        doi=esc(row['doi']); journal += r' doi: \href{https://doi.org/'+doi+'}{'+doi+'}'
+    body=authors+'\n\n'+r'\emph{'+esc(row['title'])+'}.\n\n'+journal+'.'
+    if row.get('notes'): body+='\n\n'+esc(row['notes'])
+    return body
+
+def talk(row):
+    place=row.get('location') or (row.get('city','')+(' ('+row['country']+')' if row.get('country') else ''))
+    parts=[r'\emph{'+esc(row['event'])+'}']
+    if row.get('institution'): parts.append(esc(row['institution']))
+    parts.append(esc(', '.join(v for v in [row.get('date'),place] if v)))
+    parts.append(r'\underline{'+esc(row['role'])+'}')
+    return '\n\n'.join(parts)
+
+for name, rows, render, category, allowed in [('publications',p,publication,'status',{'published','preprint','in_press'}),('talks',t,talk,'type',{'invited','scheduled','other'})]:
+    last = None
+    lines = []
+    for row in sorted(rows,key=lambda r:r['year'],reverse=True):
+        if row[category] not in allowed or type(row['year']) is not int:
+            raise ValueError(f'Invalid {name} entry: {row}')
+        year = row['year']
+        lines.append(item(year if year != last else '',render(row)))
+        last = year
+    outputs[name] = '\n\n'.join(lines)
+fund, conf, roles = Counter(), Counter(), Counter()
+lines = []
+for row in g:
+    lab, total = amount(row,'lab_amount'), amount(row,'total_amount')
+    cur, role = row['currency'], row['role']
+    if cur not in {'EUR','DKK'} or role not in {'PI','co-PI'} or lab > total:
+        raise ValueError(f'Invalid research grant: {row}')
+    fund[cur] += lab; roles[role] += 1
+    lines.append(item(row['years'],r'\textbf{'+row['agency']+r'}\par '+row['project']+r'\par {\bfseries\num{'+str(lab)+r'}}\slash'+money(total,cur)+', '+role))
+outputs['grants']='\n\n'.join(lines)
+lines=[]
+for row in c:
+    val, cur = amount(row,'amount'),row['currency']
+    if cur not in {'EUR','CHF'}: raise ValueError(f'Invalid conference currency: {cur}')
+    conf[cur]+=val
+    lines.append(item(row['year'],r'\textbf{'+row['agency']+r'}\par '+row['event']+r'\par '+money(val,cur)+', '+row['role']))
+outputs['conference_funding']='\n\n'.join(lines)
+totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=fund['EUR'],cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=conf['EUR'],cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
+outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
+for name, body in outputs.items(): write(name,body)
+print(totals)

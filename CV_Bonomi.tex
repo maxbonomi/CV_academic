@@ -1,0 +1,299 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=21mm,top=23mm,bottom=22mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Sans}
+\usepackage{xcolor,hyperref,fancyhdr,needspace,eurosym}
+\definecolor{navy}{HTML}{203B53}
+\definecolor{muted}{HTML}{52616D}
+\hypersetup{colorlinks=true,urlcolor=navy,pdftitle={Massimiliano Bonomi - Curriculum Vitae},pdfauthor={Massimiliano Bonomi}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{muted} MASSIMILIANO BONOMI}
+\fancyhead[R]{\small\color{muted} CURRICULUM VITAE}
+\fancyfoot[R]{\small\color{muted}\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\ecvsection}[1]{\par\Needspace{5\baselineskip}\vspace{12pt}{\Large\bfseries\color{navy}#1}\par\vspace{2pt}{\color{navy!35}\hrule}\vspace{7pt}}
+\newcommand{\ecvitem}[2]{\par\noindent\begin{minipage}[t]{.19\linewidth}\raggedright\small\color{muted}\bfseries #1\end{minipage}\hfill\begin{minipage}[t]{.78\linewidth}\setlength{\parskip}{2pt}\raggedright #2\end{minipage}\par\vspace{5pt}}
+\newcommand{\cvsummary}[1]{\par\noindent{\small\color{navy}\bfseries #1}\par\smallskip}
+
+% Generated totals and formatting.
+\usepackage{siunitx,etoolbox}
+\sisetup{group-separator={,},group-minimum-digits=4}
+\input{generated/summaries.tex}
+\newcommand{\cvtotal}[1]{\num{\csname #1\endcsname}}
+\newcommand{\cvmoney}[2]{\ifstrequal{#2}{EUR}{\num{#1}\euro{}}{#2~\num{#1}}}
+% Optional cache produced by update_scholar.sh.
+\InputIfFileExists{generated/scholar_metrics.tex}{}{}
+\providecommand{\scholarCitations}{N/A}
+\providecommand{\scholarHindex}{N/A}
+\providecommand{\scholarDate}{N/A}
+
+\begin{document}
+\thispagestyle{empty}
+{\fontsize{30}{34}\selectfont\bfseries\color{navy} Massimiliano Bonomi}\par
+\vspace{5pt}
+{\large Head of Computational Structural Biology Unit, Institut Pasteur}\par
+Directeur de recherche, CNRS \quad | \quad PRAIRIE Fellow\par
+\vspace{5pt}
+{\small 28 rue du Docteur Roux, 75015 Paris, France\par
+\href{mailto:mbonomi@pasteur.fr}{mbonomi@pasteur.fr} \quad | \quad \href{https://research.pasteur.fr/en/team/computational-structural-biology/}{Lab website} \quad | \quad \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}\par
+\href{https://orcid.org/0000-0002-7321-0004}{ORCID: 0000-0002-7321-0004} \quad | \quad \href{https://bsky.app/profile/bonomimax.bsky.social}{@bonomimax.bsky.social}}
+\ecvsection{Professional experience}
+
+\ecvitem{2024-Present}{\textbf{Head of Computational Structural Biology Unit}\par Institut Pasteur (France)}
+
+\ecvitem{2024-Present}{\textbf{Fellow}\par PRAIRIE - PaRis Artificial Intelligence Research InstitutE (France)}
+
+\ecvitem{2023-Present}{\textbf{Directeur de recherche de 2e classe, UMR 3528}\par Centre national de la recherche scientifique (France)}
+
+\ecvitem{2021-2023}{\textbf{Group Leader, Structural Bioinformatics Unit}\par Institut Pasteur (France)}
+
+\ecvitem{2018-2023}{\textbf{Charg\'{e} de recherche de classe normal, UMR 3528}\par Centre national de la recherche scientifique (France)}
+
+\ecvitem{2014-2016}{\textbf{Consultant}\par University of Washington (USA)}
+
+\ecvitem{2013-2018}{\textbf{Postdoctoral researcher - Vendruscolo group}\par University of Cambridge (UK)}
+
+\ecvitem{2010-2013}{\textbf{Postdoctoral researcher - Sali group}\par University of California San Francisco (USA)}
+
+\ecvsection{Education and training}
+
+\ecvitem{June 2019}{\textbf{Habilitation \`{a} diriger des recherches (HDR)}\par Sorbonne Universit\'{e} (France)}
+
+\ecvitem{2006-2010}{\textbf{Ph.D. - Parrinello Group}\par ETH Zurich (Switzerland)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+\ecvsection{Publications}
+\cvsummary{\cvtotal{cvpublications} publications (including \cvtotal{cvpreprints} preprints)
+    \enspace\textbullet\enspace \scholarCitations{} citations
+    \enspace\textbullet\enspace h-index: \scholarHindex}
+{\footnotesize\color{muted}Source: \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}%
+\ifdefstring{\scholarDate}{N/A}{ (metrics unavailable)}{ (updated \scholarDate)}\par}
+\medskip
+
+
+\input{generated/publications.tex}
+
+
+\ecvsection{Research funding}
+\cvsummary{\cvtotal{cvfundingEUR}\euro{} + DKK \cvtotal{cvfundingDKK} allocated to the lab \quad | \quad \cvtotal{cvgrants} grants (\cvtotal{cvpi} PI, \cvtotal{cvcopi} co-PI)}
+ \noindent\textit{Amounts: lab / total awarded}\par\smallskip 
+
+\input{generated/grants.tex}
+
+
+\ecvsection{Conference funding}
+\cvsummary{\cvtotal{cvconferencegrants} grants \quad | \quad \cvtotal{cvconferenceEUR}\euro{} + CHF \cvtotal{cvconferenceCHF}}
+
+
+\input{generated/conference_funding.tex}
+
+\ecvsection{Awards}
+
+\ecvitem{2023-}{\textbf{CNRS}\par RIPEC C2 Prime\par \euro{}12000 / year}
+
+\ecvitem{2022-}{\textbf{CNRS}\par RIPEC C3 Prime for quality of research activities\par \euro{}3500 / year}
+
+\ecvitem{2018-2021}{\textbf{CNRS}\par Prime d’encadrement doctoral et de recherche\par \euro{}3500/year}
+
+\ecvsection{Computational grants}
+
+
+\ecvitem{2022-2024}{\textbf{DARI - Jean Zay HPC}\par Massimiliano Bonomi\par Elucidating the mechanism of activation of the meningococcus ClpP protease\par 100000 GPU hours, equivalent cost of approx. \euro{}29300}
+
+\ecvitem{2021-2022}{\textbf{PRACE Call 22 for Project Access}\par Massimiliano Bonomi\par ModFil – Modulating the structure and dynamics of bacterial filaments\par 107.6 million core hours}
+
+\ecvitem{2020-2021}{\textbf{DARI A9}\par Massimiliano Bonomi\par Modulation of the potency of serotonin by the N-terminus of 5-HT1B receptor\par 122000 GPU hours, equivalent cost of approx. \euro{}71500}
+
+\ecvitem{2019-2020}{\textbf{PRACE Call 19 for Project Access}\par Massimiliano Bonomi\par DynPil - Functional dynamics of the bacterial type-IV pilus and type-2 secretion system pseudopilus\par 93.2 million core hours}
+
+\ecvitem{2017-2018}{\textbf{PRACE DECI-14}\par Michele Vendruscolo and Massimiliano Bonomi\par Simultaneous determination of protein structure and dynamics using cryo-electron microscopy data\par 6,160,000 DECI standard hours}
+
+\ecvitem{2016-2018}{\textbf{EPSRC-funded ARCHER Leadership Grant}\par Michele Vendruscolo, Gabriella Heller, and Massimiliano Bonomi\par Metainference metadynamics of small-molecule interactions with the Alzheimer-related amyloid-$\beta$ peptide\par 200,000 kAU awarded, equivalent cost of approx. GBP100,000}
+
+\ecvsection{Software and databases}
+
+\ecvitem{2024-Present}{Founder and curator of PLUMED-TUTORIALS (\href{https://www.plumed-tutorials.org}{www.plumed-tutorials.org})}
+\ecvitem{2022-Present}{Founder and curator of HARIBOSS (\href{https://hariboss.pasteur.cloud}{https://hariboss.pasteur.cloud})}
+\ecvitem{2019-Present}{Founder and curator of PLUMED-NEST (\href{https://www.plumed-nest.org}{www.plumed-nest.org})} 
+\ecvitem{2009-Present}{Founder and core developer of PLUMED (\href{https://www.plumed.org}{www.plumed.org})}
+
+\ecvsection{Supervision and mentoring}
+
+\ecvitem{Supervisor}{1 Permanent staff\slash 8 Postdocs\slash 4 PhD students\slash 3 Master students}
+\ecvitem{Co-supervisor}{2 PhD students}
+\ecvitem{Mentor}{1 Postdoc\slash 1 PhD student}
+
+\ecvsection{Institutional responsibilities}
+
+\ecvitem{2024-Present}{U5 representative in the Senior Management Board (CODIR) at Institut Pasteur, Paris (France)}
+\ecvitem{2023-Present}{Steering committee of ``Artificial Intelligence at the Institut Pasteur'', Paris (France)}
+\ecvitem{2021-Present}{Correspondant International and Europe-Innovation INSB - CNRS UMR3528}
+\ecvitem{2020-Present}{10 PhD committees/juries (France, Italy, Denmark, Sweden)}
+\ecvitem{2019-Present}{Coordination of the PLUMED consortium (80 members, 56 institutions, 17 countries)}
+
+\ecvsection{Expertise}
+
+
+\ecvitem{Journal reviewer}{42 international journals: Acta Crystallographica Section D, BMC Molecular and Cell Biology, Biochemical Society Transactions, Biointerphases, Biological Chemistry, Biophysical Journal, Chemical Physics Letters, Communications Chemistry, Computational and Structural Biotechnology Journal, Current Opinion in Structural Biology, Entropy, European Biophysics Journal, FEBS Letters, Frontiers Molecular Biosciences, International Journal of Molecular Sciences, iScience, Journal of Chemical Information and Modeling, Journal of Chemical Physics, Journal of Chemical Theory and Computation, Journal of Computational Chemistry, Journal of Molecular Liquids, Journal of Physical Chemistry, Journal of Theoretical and Computational Chemistry, Journal of the American Chemical Society, Langmuir, Matter, Nature Biotechnology, Nature Communication, Nature Computational Science, Nature Machine Intelligence, Nature Methods, PLoS Computational Biology, PLoS ONE, PLoS Pathogens, Protein Science, QRB Discovery, Science Advances, Scientific Reports, Structure, The Journal of Physical Chemistry Letters, Trends in Biochemical Sciences, WIREs Computational Molecular Science}
+
+\ecvitem{Grant reviewer}{Université Paris Cité (France, 2026)
+
+
+
+Indo-French Centre for the Promotion of Advanced Research (France, 2025)
+
+
+
+Sorbonne University (France, 2025)
+
+
+
+Institut Pasteur Italia (Italy, 2024)
+
+
+
+Czech Science Foundation (Czech Republic, 2024)
+
+
+
+Institut Pasteur (France, 2023-)
+
+
+
+ERC Advanced Grant (Belgium, 2023)
+
+
+
+United States-Israel Binational Science Foundation (Israel, 2023)
+
+
+
+PRACE proposals for Project Access (Belgium, 2022)
+
+
+
+TIFR - Tata Institute Of Fundamental Research (India, 2021)
+
+
+
+ANR - Agence Nationale de la Recherche (France, 2021)
+
+
+
+CECAM - Centre Européen de Calcul Atomique et Moléculaire (Switzerland, 2020)
+
+
+
+ISF - Israel Science Foundation (Israel, 2019)
+
+
+
+Italian Ministry of Education, University, and Research (Italy, 2018)}
+
+\ecvitem{External expert}{UK Research and Innovation, Medical Research Council (UK, 2025)
+
+
+
+International Scientific Advisory Board of the Cluster of Excellence SCALE, Subcellular Architecture of Life (Germany, 2025-)
+
+
+
+Technische Universität München (Germany, 2024)
+
+
+
+Department of Physics, ETH Zurich (Switzerland, 2022)
+
+
+
+INRIA - Institut national de recherche en sciences et technologies du numérique (France, 2021)
+
+
+
+Faculty of Science of the University of Amsterdam (Netherlands, 2021)
+
+
+
+Czech Academy of Sciences (Czech Republic, 2020)
+
+
+
+University of Michigan (USA, 2019)}
+
+\ecvitem{Panel member}{DFG - German Research Foundation (Germany, 2024)
+
+
+
+WWTF - Vienna Science and Technology Fund (Austria, 2023)}
+
+\ecvitem{Editor}{Editorial Board ``PRX Life'' (2025-)
+
+
+
+Specialty Chief Editor of Frontiers in Molecular Biosciences - Biological Modeling and Simulation (2021-2024)
+
+
+
+Topic Editor for Frontiers in Molecular Biosciences - Biological Modeling and Simulation Research Topic ``Experiments and Simulations: A Pas de Deux to Unravel Biological Function'' (2021)
+
+
+
+Associate Editor of Frontiers in Molecular Biosciences - Biological Modeling and Simulation (2019-2021)
+
+
+
+Editor of the volume ``Biomolecular Simulations: Methods and Protocols'' in Springer series ``Methods in Molecular Biology'' (2019)}
+
+\ecvsection{Event organization}
+\ecvitem{2026}{EMBO Lecture Course ``AI-Driven Approaches in Structural Biology'', April 26-May 2, Bengaluru (India)}
+\ecvitem{2026}{CECAM Flagship Workshop ``Integrative and multiscale modelling approaches to illuminate cryoEM/ET data'', March 17-19, Toulouse (France)}
+\ecvitem{2024}{Thematic half-day at Institut Pasteur ``AI in structural biology: what’s next?'', 50 participants, November 12, Paris (France)}
+\ecvitem{2023}{CECAM Flagship School ``Enhanced sampling methods with PLUMED'', 118 participants, July 3-6, Lausanne (Switzerland)}
+\ecvitem{2023}{CECAM Flagship Workshop ``RNA dynamics from experimental and computational approaches'', 40 participants, June 26-28, Paris (France)}
+\ecvitem{2023-Present}{PARNAM - Paris RNA Club meeting, 30 participants, Paris (France)}
+\ecvitem{2022}{CECAM Flagship Workshop ``20 years of Metadynamics'', 100 participants, September 5-8, Lausanne (Switzerland)}
+\ecvitem{2022}{Instruct-ERIC Training Course ``Instruct-ing structural biologists towards integration'', 40 participants, July 21, Online}
+\ecvitem{2019}{CECAM Flagship School ``Open source software for enhanced-sampling simulations'', 55 participants, July 22-27, Lugano (Switzerland)}
+\ecvitem{2017}{``PLUMED Tutorial and User Meeting'', 49 participants, May 22-27, Trieste (Italy)}
+\ecvitem{2014}{CECAM Flagship School ``Enhancing molecular simulations with PLUMED'', 61 participants, May 28 - June 2, Belfast (UK)}
+
+
+\ecvsection{Educational activities}
+
+\ecvitem{2025-Present}{Director of ``AI in Life Sciences'' PhD course at Institut Pasteur (6 days/year), Paris (France)}
+\ecvitem{2019-Present}{Free-energy calculations with PLUMED (1 day/year), Universit\'{e} Paris Cit\'{e}, Paris (France)}
+\ecvitem{2024}{Structural Biology and Biophysics I graduate course (2 hours), Scripps Research, La Jolla (USA)}
+\ecvitem{2024}{Introduction to Structural Bioinformatics (5 days), Institut Pasteur Laos, Vientiane (Laos)}
+\ecvitem{2021-2022}{PLUMED Masterclass, Zoom/YouTube (1 hour/week), viewed by 52,361 users}
+\ecvitem{2020-2022}{Lecturer at University of Pavia (2 hours), Pavia (Italy)}
+\ecvitem{2022}{EMBO course ``Integrative cellular structural biology'' (2 hours), Paris (France)}
+\ecvitem{2019}{EMBO course ``Integrative Structural Biology'' (2 hours), Paris (France)}
+\ecvitem{2018}{Lecturer at Federal University of Agriculture (5 days), Abeokuta (Nigeria)}
+\ecvitem{2017}{Lecturer at University of Cambridge (2 weeks), Cambridge (UK)}
+\ecvitem{2016}{Lecturer at SISSA (5 days), Trieste (Italy)}
+\ecvitem{2014}{Lecturer at Universit\`{a} della Svizzera Italiana (4 hours), Lugano (Switzerland)}
+
+
+\ecvsection{Lectures, talks and posters presentations}
+\cvsummary{\cvtotal{cvinvitedtalks} invited talks \quad | \quad \cvtotal{cvtalks} total presentations and lecture entries}
+
+
+\input{generated/talks.tex}
+
+
+\end{document}
