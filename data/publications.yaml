@@ -131,13 +131,74 @@
   - P. C. Biggin
   - L. V. Bock
   - M. Bonomi
-  - …
+  - C. L. Brooks
+  - G. Bussi
+  - P. Carloni
+  - A. Cavalli
+  - M. Chavent
+  - T. Cheatham
+  - C. Chipot
+  - P. Choudhary
+  - R. Gama Lima Costa
+  - F. Fraternali
+  - R. Galindo-Murillo
+  - T. Galochkina
+  - V. Gapsys
+  - J. Gebbie-Rayet
+  - J.-C. Gelly
+  - J. L. Gelpí
+  - H. Gohlke
+  - O. Gracia i Carmona
+  - B. L. de Groot
+  - I. L. Grothaus
+  - H. Grubmüller
+  - X. Huang
+  - W. Im
+  - P. Johansson
+  - J. Kalayan
+  - Y. Karami
+  - J. Kleinjung
+  - C. Laughton
+  - P. Li
+  - E. Lindahl
+  - C. I. Lynch
+  - A. D. MacKerell
+  - D. Mandelli
+  - K. M. Merz
+  - S. Movilla
+  - M. Municoy
+  - F. Musyaffa
+  - G. Nagy
+  - P. Navarro
+  - M. S. O'Connor
+  - A. Oxenfarth
+  - A. Perez
+  - L. Phan
+  - P. Poulain
+  - I. Ranaweera
+  - H. Schwalbe
+  - I. Serrano-Chacón
+  - A. K. Shaytan
+  - M. Sikora
+  - N. de Silva
+  - P. C. Telles de Souza
+  - J. Šponer
+  - Y. Sugita
+  - D. Suh
+  - I. Tuñón
+  - S. Velankar
+  - A. Wacker
+  - C. J. Wilson
+  - Y. Zhang
+  - K. Zinovjev
   - M. Orozco
   title: Good Practices for Molecular Dynamics Simulations in the Era of FAIR Data
   journal: WIREs Comput. Mol. Sci.
   volume: '16'
   pages: e70100
+  doi: 10.1002/wcms.70100
   status: published
+
 
 - year: 2026
   authors:
@@ -256,29 +317,209 @@
   - M. Bonomi
   - G. Bussi
   - C. Camilloni
-  - et al.
+  - B. I. Armstrong
+  - A. Arsiccio
+  - S. Aureli
+  - F. Ballabio
+  - M. Bernetti
+  - L. Bonati
+  - S. G. H. Brookes
+  - Z. F. Brotzakis
+  - R. Capelli
+  - M. Ceriotti
+  - K.-T. Chan
+  - P. Cossio
+  - S. Dasetty
+  - D. Donadio
+  - B. Ensing
+  - A. L. Ferguson
+  - G. Fraux
+  - J. D. Gale
+  - F. L. Gervasio
+  - T. Giorgino
+  - N. S. M. Herringer
+  - G. M. Hocky
+  - S. E. Hoff
+  - M. Invernizzi
+  - O. Languin-Cattoën
+  - V. Leone
+  - V. Limongelli
+  - O. Lopez-Acevedo
+  - F. Marinelli
+  - P. Febrer Martinez
+  - M. Masetti
+  - S. Mehdi
+  - A. Michaelides
+  - M. H. Murtada
+  - M. Parrinello
+  - P. M. Piaggi
+  - A. Pietropaolo
+  - F. Pietrucci
+  - S. Pipolo
+  - C. Pritchard
+  - P. Raiteri
+  - S. Raniolo
+  - D. Rapetti
+  - V. Rizzi
+  - J. Rydzewski
+  - M. Salvalaglio
+  - C. Schran
+  - A. Seal
+  - A. Shayesteh Zadeh
+  - T. F. D. Silva
+  - V. Spiwok
+  - G. Stirnemann
+  - D. Sucerquia
+  - P. Tiwary
+  - O. Valsson
+  - M. Vendruscolo
+  - G. A. Voth
+  - A. D. White
+  - J. Wu
   title: 'PLUMED Tutorials: a collaborative, community-driven learning ecosystem'
   journal: J. Chem. Phys.
   volume: '162'
-  pages: 092501
+  pages: '092501'
+  doi: 10.1063/5.0251501
   status: published
+
 
 - year: 2025
   authors:
-  - R. Amaro
-  - J. Aqvist
+  - R. E. Amaro
+  - J. Åqvist
   - I. Bahar
   - F. Battistini
   - A. Bellaiche
   - D. Beltran
-  - P.C. Biggin
+  - P. C. Biggin
   - M. Bonomi
-  - '...'
+  - G. R. Bowman
+  - R. A. Bryce
+  - G. Bussi
+  - P. Carloni
+  - D. A. Case
+  - A. Cavalli
+  - C.-E. A. Chang
+  - T. E. Cheatham III
+  - M. S. Cheung
+  - C. Chipot
+  - L. T. Chong
+  - P. Choudhary
+  - G. A. Cisneros
+  - C. Clementi
+  - R. Collepardo-Guevara
+  - P. Coveney
+  - R. Covino
+  - T. D. Crawford
+  - M. Dal Peraro
+  - B. L. de Groot
+  - L. Delemotte
+  - M. De Vivo
+  - J. W. Essex
+  - F. Fraternali
+  - J. Gao
+  - J. L. Gelpí
+  - F. L. Gervasio
+  - F. D. González-Nilo
+  - H. Grubmüller
+  - M. G. Guenza
+  - H. V. Guzman
+  - S. Harris
+  - T. Head-Gordon
+  - R. Hernandez
+  - A. Hospital
+  - N. Huang
+  - X. Huang
+  - G. Hummer
+  - J. Iglesias-Fernández
+  - J. H. Jensen
+  - S. Jha
+  - W. Jiao
+  - W. L. Jorgensen
+  - S. C. L. Kamerlin
+  - S. Khalid
+  - C. Laughton
+  - M. Levitt
+  - V. Limongelli
+  - E. Lindahl
+  - K. Lindorff-Larsen
+  - S. Loverde
+  - M. Lundborg
+  - Y. L. Luo
+  - F. J. Luque
+  - C. I. Lynch
+  - A. D. MacKerell
+  - A. Magistrato
+  - S. J. Marrink
+  - H. Martin
+  - J. A. McCammon
+  - K. Merz
+  - V. Moliner
+  - A. J. Mulholland
+  - S. Murad
+  - A. N. Naganathan
+  - S. Nangia
+  - F. Noe
+  - A. Noy
+  - J. Oláh
+  - M. L. O’Mara
+  - M. J. Ondrechen
+  - J. N. Onuchic
+  - A. Onufriev
+  - S. Osuna
+  - G. Palermo
+  - A. R. Panchenko
+  - S. Pantano
+  - C. Parish
+  - M. Parrinello
+  - A. Perez
+  - T. Perez-Acle
+  - J. R. Perilla
+  - B. M. Pettitt
+  - A. Pietropaolo
+  - J.-P. Piquemal
+  - A. B. Poma
+  - M. Praprotnik
+  - M. J. Ramos
+  - P. Ren
+  - N. Reuter
+  - A. Roitberg
+  - E. Rosta
+  - C. Rovira
+  - B. Roux
+  - U. Rothlisberger
+  - K. Y. Sanbonmatsu
+  - T. Schlick
+  - A. K. Shaytan
+  - C. Simmerling
+  - J. C. Smith
+  - Y. Sugita
+  - K. Świderek
+  - M. Taiji
+  - P. Tao
+  - D. P. Tieleman
+  - I. G. Tikhonova
+  - J. Tirado-Rives
+  - I. Tuñón
+  - M. W. van der Kamp
+  - D. van der Spoel
+  - S. Velankar
+  - G. A. Voth
+  - R. Wade
+  - A. Warshel
+  - V. V. Welborn
+  - S. D. Wetmore
+  - T. J. Wheeler
+  - C. F. Wong
+  - L. W. Yang
+  - M. Zacharias
   - M. Orozco
   title: The need to implement FAIR principles in biomolecular simulations
   journal: Nat. Methods
   volume: '22'
-  pages: '641'
+  pages: '641-645'
+  doi: 10.1038/s41592-025-02635-0
   status: published
 
 - year: 2025
@@ -626,14 +867,35 @@
   authors:
   - S. Temmam★
   - K. Vongphayloth★
-  - E. Baquero Salazar★
+  - E. Baquero★
   - S. Munier★
   - M. Bonomi★
-  - et al.
-  title: Discovery of bat coronaviruses close to SARS-CoV-2 and infectious for human cells
+  - B. Regnault
+  - B. Douangboubpha
+  - Y. Karami
+  - D. Chrétien
+  - D. Sanamxay
+  - V. Xayaphet
+  - P. Paphaphanh
+  - V. Lacoste
+  - S. Somlor
+  - K. Lakeomany
+  - N. Phommavanh
+  - P. Pérot
+  - O. Dehan
+  - F. Amara
+  - F. Donati
+  - T. Bigot
+  - M. Nilges
+  - F. A. Rey
+  - S. van der Werf
+  - P. T. Brey
+  - M. Eloit
+  title: Bat coronaviruses related to SARS-CoV-2 and infectious for human cells
   journal: Nature
   volume: '604'
   pages: '330'
+  doi: 10.1038/s41586-022-04532-4
   status: published
 
 - year: 2021

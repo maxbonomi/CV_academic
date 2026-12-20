@@ -60,8 +60,27 @@ def esc(value):
     mapping = {'&':r'\&','%':r'\%','#':r'\#','_':r'\_','$':r'\$', '{':r'\{','}':r'\}', '\\':r'\textbackslash{}','~':r'\textasciitilde{}','^':r'\textasciicircum{}','β':r'$\beta$','α':r'$\alpha$','γ':r'$\gamma$','★':r'$^\star$'}
     return ''.join(mapping.get(ch,ch) for ch in str(value))
 
+def shorten_authors(authors):
+    if len(authors) <= 5 or any('plumed consortium' in a.lower() for a in authors):
+        return authors
+    own = [i for i, a in enumerate(authors) if a.rstrip('★') == 'M. Bonomi']
+    if not own:
+        return authors
+    keep = set(range(3)) | set(own) | {len(authors)-1}
+    for i in own:
+        if len(authors)-i-1 <= 3:
+            keep.update(range(i+1, len(authors)))
+    result = []
+    previous = -1
+    for i in sorted(keep):
+        if i > previous+1:
+            result.append('...')
+        result.append(authors[i])
+        previous = i
+    return result
+
 def publication(row):
-    authors = ', '.join(r'\textbf{'+esc(a)+'}' if a.rstrip('★') == 'M. Bonomi' else esc(a) for a in row['authors'])
+    authors = ', '.join(r'\textbf{'+esc(a)+'}' if a.rstrip('★') == 'M. Bonomi' else esc(a) for a in shorten_authors(row['authors']))
     if not authors.endswith('.'): authors += '.'
     journal = esc(row['journal'])
     if row.get('volume'): journal += ' '+esc(row['volume'])
