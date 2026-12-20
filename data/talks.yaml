@@ -1,3 +1,10 @@
+- year: 2027
+  event: “Seminars of the Scientific Council of Institut Pasteur"
+  date: September 7
+  city: Paris 
+  country: France
+  role: Invited speaker
+  type: invited
 
 - year: 2027
   event: CECAM Flagship Workshop “Integrating Machine Learning and Molecular Simulations for Binding Affinity Prediction" 
@@ -24,7 +31,7 @@
   type: invited
 
 - year: 2027
-  event: '“EMBO Workshop: In situ structural biology: bridging molecular mechanisms with system-wide approaches”'
+  event: 'EMBO Workshop “In situ structural biology: bridging molecular mechanisms with system-wide approaches”' 
   date: February 9-12
   city: Heidelberg
   country: Germany
@@ -36,6 +43,13 @@
   date: January 15-17
   city: Bonn
   country: Germany
+  role: Invited speaker
+  type: invited
+
+- year: 2027
+  event: “IDPseminars”
+  date: January 7 
+  location: online
   role: Invited speaker
   type: invited
 
@@ -88,19 +102,20 @@
   type: invited
 
 - year: 2026
-  event: “IDPseminars”
-  date: September 3
-  location: online
-  role: Invited speaker
-  type: invited
-
-- year: 2026
   event: “DYNAVIR meeting”
   date: May 5-7
   city: Montpellier
   country: France
   role: Speaker
-  type: other
+  type: contributed
+
+- year: 2026
+  event: “Seminar at the Conseil d'administration of Institut Pasteur"
+  date: April 5
+  city: Paris
+  country: France
+  role: Invited speaker 
+  type: invited 
 
 - year: 2026
   event: “AiChemist”
@@ -349,14 +364,6 @@
   type: invited
 
 - year: 2024
-  event: 'Structural Biology and Biophysics I graduate course at Scripps Research: “Intro to Molecular Dynamics”'
-  date: November 11
-  city: online, La Jolla
-  country: USA
-  role: Invited speaker
-  type: invited
-
-- year: 2024
   event: Biophysical Society thematic meeting “Emerging Theoretical Approaches to Complement Single-Particle Cryo-Electron Microscopy”
   date: October 21-25
   city: Trieste
@@ -377,14 +384,6 @@
   date: October 9
   city: Paris
   country: France
-  role: Invited speaker
-  type: invited
-
-- year: 2024
-  event: Computational Structural Biology course at Institut Pasteur Laos.
-  date: September 30-October 4
-  city: Vientiane
-  country: Laos
   role: Invited speaker
   type: invited
 
@@ -524,22 +523,6 @@
   type: invited
 
 - year: 2023
-  event: CECAM Flagship School “Enhanced sampling methods with PLUMED”
-  date: July 3-6
-  city: Lausanne
-  country: Switzerland
-  role: Organizer and lecturer
-  type: other
-
-- year: 2023
-  event: CECAM Flagship Workshop “RNA dynamics from experimental and computational approaches”
-  date: June 26-28
-  city: Paris
-  country: France
-  role: Organizer and lecturer
-  type: other
-
-- year: 2023
   event: Seminar at Institut de Biologie Physico-Chimique
   date: June 1
   city: Paris
@@ -592,15 +575,7 @@
   city: San Diego
   country: USA
   role: Poster presentation
-  type: other
-
-- year: 2022
-  event: “Lecture for the Computational Chemistry and Biology course at University of Pavia”
-  date: December 16
-  city: Pavia
-  country: Italy
-  role: Invited speaker
-  type: invited
+  type: poster
 
 - year: 2022
   event: Netherlands Society on Biomolecular Modelling - Fall Meeting 2022
@@ -609,21 +584,6 @@
   country: Belgium
   role: Invited speaker
   type: invited
-
-- year: 2022
-  event: CECAM Flagship Workshop “20 years of Metadynamics”
-  date: September 5-8
-  city: Lausanne
-  country: Switzerland
-  role: Organizer and lecturer
-  type: other
-
-- year: 2022
-  event: Instruct-ERIC Training Course “Instruct-ing structural biologists towards integration”
-  date: July 18-21
-  location: Online
-  role: Organizer and lecturer
-  type: other
 
 - year: 2022
   event: New Equilibrium Biosciences “IDP Conversations”
@@ -646,7 +606,7 @@
   city: Paris
   country: France
   role: Speaker
-  type: other
+  type: contributed 
 
 - year: 2022
   event: “NMR a tool for Biology”
@@ -662,7 +622,7 @@
   city: San Francisco
   country: USA
   role: Speaker
-  type: other
+  type: contributed 
 
 - year: 2022
   event: “ELIXIR IDP community”
@@ -721,39 +681,10 @@
   type: invited
 
 - year: 2021
-  event: '“PLUMED Masterclass 21.7: Optimizing PLUMED performances”'
-  date: Aprile 16-May 3
-  location: Online
-  role: Lecturer
-  type: other
-
-- year: 2021
   event: “Frontiers of biomedicine empowered by computational approaches and biophysical principles”
   date: March 15-17
   city: Suzhou
   country: China
-  role: Invited speaker
-  type: invited
-
-- year: 2021
-  event: '“PLUMED Masterclass 21.4: Metadynamics”'
-  date: March 1-8
-  location: Online
-  role: Lecturer
-  type: other
-
-- year: 2021
-  event: '“PLUMED Masterclass 21.1: PLUMED syntax and analysis”'
-  date: January 18-25
-  location: Online
-  role: Lecturer
-  type: other
-
-- year: 2020
-  event: “Lecture for the Computational Chemistry and Biology course at University of Pavia”
-  date: December 18
-  city: Pavia
-  country: Italy
   role: Invited speaker
   type: invited
 
@@ -788,14 +719,6 @@
   country: Brasil
   role: Invited speaker
   type: invited
-
-- year: 2019
-  event: CECAM Flagship School “Open source software for enhanced-sampling simulations”
-  date: July 22-27
-  city: Lugano
-  country: Switzerland
-  role: Organizer and lecturer
-  type: other
 
 - year: 2019
   event: EMBO Course “Integrative and cellular structural biology”
@@ -867,7 +790,7 @@
   city: Paris
   country: France
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2018
   event: “Institut Pasteur - Journee Departementale”
@@ -925,14 +848,6 @@
   role: Invited speaker
   type: invited
 
-- year: 2018
-  event: “Advanced School on Applications of First Principles and Molecular Simulations in Physical Sciences”
-  date: February 5-16
-  city: Abeokuta
-  country: Nigeria
-  role: Invited speaker
-  type: invited
-
 - year: 2017
   event: Seminar at Vlaams Instituut voor Biotechnologie - VUB
   date: November 24
@@ -950,20 +865,12 @@
   type: invited
 
 - year: 2017
-  event: “Computer simulation methods in chemistry and physics”
-  date: October 19-November 1
-  city: Cambridge
-  country: UK
-  role: Lecturer
-  type: other
-
-- year: 2017
   event: '“Disordered protein segments: revisiting the structure-function paradigm”'
   date: October 3-6
   city: Paris
   country: France
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2017
   event: “Conformational Ensembles from Experimental Data and Computer Simulations”
@@ -971,7 +878,7 @@
   city: Berlin
   country: Germany
   role: Speaker
-  type: other
+  type: contributed 
 
 - year: 2017
   event: “CCP-EM / CCP-BioSim - Computation for Biomolecular Cryo-Electron Microscopy and Tomography”
@@ -980,14 +887,6 @@
   country: UK
   role: Invited speaker
   type: invited
-
-- year: 2017
-  event: “PLUMED Tutorial and User Meeting”
-  date: May 22-27 2017
-  city: Trieste
-  country: Italy
-  role: Organizer and Lecturer
-  type: other
 
 - year: 2017
   event: Seminar at Center for Interdisciplinary Research in Biology at Collège de France
@@ -1030,14 +929,6 @@
   type: invited
 
 - year: 2016
-  event: “Summer School on Atomistic Simulation Techniques for Material Science, Nanotechnology, and Biophysics”
-  date: July 18-22
-  city: CECAM, Trieste
-  country: Italy
-  role: Invited speaker
-  type: invited
-
-- year: 2016
   event: Seminar at Schrodinger
   date: Schrodinger
   city: July 6, New York City
@@ -1074,24 +965,16 @@
   date: March 9-11
   city: Munster
   country: Germany
-  role: Lecturer
-  type: other
+  role: Invited speaker
+  type: invited 
 
 - year: 2015
   event: “Computational Biology MPhil at University of Cambridge”
   date: March 3-4
   city: Cambridge
   country: UK
-  role: Lecturer
-  type: other
-
-- year: 2014
-  event: “Enhancing molecular simulations with PLUMED”
-  date: May 28-June 2
-  city: Belfast
-  country: UK
-  role: Organizer and lecturer
-  type: other
+  role: Invited speaker 
+  type: invited 
 
 - year: 2014
   event: “2nd Annual Meeting of the Centre for Misfolding Diseases”
@@ -1147,7 +1030,7 @@
   city: Lake Tahoe
   country: USA
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2013
   event: Seminar at Lawrence Livermore National Laboratory
@@ -1203,7 +1086,7 @@
   city: Lake Tahoe
   country: USA
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2012
   event: “Center for Structures of Membrane Proteins Annual Meeting”
@@ -1276,7 +1159,7 @@
   city: San Francisco
   country: USA
   role: Speaker
-  type: other
+  type: contributed
 
 - year: 2009
   event: Seminar at Mount Sinai School of Medicine
@@ -1292,7 +1175,7 @@
   city: Boston
   country: USA
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2008
   event: “Protein Folding Dynamics - Gordon Research Conferences”
@@ -1300,7 +1183,7 @@
   city: Ventura
   country: USA
   role: Poster presentation
-  type: other
+  type: poster
 
 - year: 2007
   event: “AIMECS 07. 6th International Medicinal Chemistry Symposium”
@@ -1308,4 +1191,4 @@
   city: Istanbul
   country: Turkey
   role: Speaker
-  type: other
+  type: contributed 

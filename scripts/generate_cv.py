@@ -107,7 +107,7 @@ def talk(row):
     parts.append(r'\underline{'+esc(row['role'])+'}')
     return '\n\n'.join(parts)
 
-for name, rows, render, category, allowed in [('publications',p,publication,'status',{'published','preprint','in_press'}),('talks',t,talk,'type',{'invited','scheduled','other'})]:
+for name, rows, render, category, allowed in [('publications',p,publication,'status',{'published','preprint','in_press'}),('talks',t,talk,'type',{'invited','contributed','poster'})]:
     last = None
     lines = []
     for number, row in enumerate(sorted(rows,key=lambda r:r['year'],reverse=True)):
@@ -141,12 +141,12 @@ for row in c:
     conf[cur]+=val
     lines.append(item(row['year'],r'\textbf{'+row['agency']+r'}\par '+row['event']+r'\par '+money(val,cur)+', '+row['role']))
 outputs['conference_funding']='\n\n'.join(lines)
-totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=rounded(research_eur),cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=rounded(conference_eur),cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
+totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=rounded(research_eur),cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=rounded(conference_eur),cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type']=='invited' for r in t),cvcontributedtalks=sum(r['type']=='contributed' for r in t),cvposters=sum(r['type']=='poster' for r in t),cvscheduled=sum(r['year']>CURRENT_YEAR for r in t))
 outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
 # Display notes use the same calendar window as the filtered lists.
 period = f'{FIRST_YEAR}--{CURRENT_YEAR}' if FIRST_YEAR is not None else ''
 pub_note = ('Only publications from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') are listed below. Full publication list available on '+r'\href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}'+'.') if period else ''
-talk_note = ('Only presentations from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') and upcoming scheduled talks are listed below.') if period else ''
+talk_note = ('Only presentations from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') and upcoming talks are listed below.') if period else ''
 outputs['summaries'] += '\n'+r'\newcommand{\cvpublicationNote}{'+pub_note+'}'
 outputs['summaries'] += '\n'+r'\newcommand{\cvtalkNote}{'+talk_note+'}'
 # Funding range uses recorded grant start years, not inferred award dates.
@@ -185,5 +185,13 @@ for role in ('Supervision', 'Mentoring'):
     if parts:
         lines.append(item(role, r'\slash '.join(parts)))
 outputs['supervision'] = '\n\n'.join(lines)
+# Event organization and education: preserve the YAML order and full descriptions.
+for name in ('events', 'education'):
+    lines = []
+    for row in load(name):
+        year = str(row['year']).replace('–', '--')
+        description = esc(row['description']).replace('“', '``').replace('”', "''").replace('–', '--')
+        lines.append(item(esc(year), description))
+    outputs[name] = '\n\n'.join(lines)
 for name, body in outputs.items(): write(name,body)
 print(totals)
