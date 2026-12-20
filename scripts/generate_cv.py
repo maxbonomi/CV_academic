@@ -3,6 +3,11 @@ from pathlib import Path
 from collections import Counter
 import yaml
 import re
+from datetime import date
+
+DISPLAY_YEARS = 5  # Set to None to display the complete career.
+CURRENT_YEAR = date.today().year
+FIRST_YEAR = CURRENT_YEAR - DISPLAY_YEARS + 1 if DISPLAY_YEARS is not None else None
 from decimal import Decimal, ROUND_HALF_UP
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
@@ -109,6 +114,8 @@ for name, rows, render, category, allowed in [('publications',p,publication,'sta
         if row[category] not in allowed or type(row['year']) is not int:
             raise ValueError(f'Invalid {name} entry: {row}')
         year = row['year']
+        if FIRST_YEAR is not None and (year < FIRST_YEAR or (name == 'publications' and year > CURRENT_YEAR)):
+            continue
         body = render(row)
         if name == 'publications':
             body = r'\textbf{[' + str(len(rows) - number) + r']}\enspace ' + body
@@ -136,6 +143,12 @@ for row in c:
 outputs['conference_funding']='\n\n'.join(lines)
 totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=rounded(research_eur),cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=rounded(conference_eur),cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
 outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
+# Display notes use the same calendar window as the filtered lists.
+period = f'{FIRST_YEAR}--{CURRENT_YEAR}' if FIRST_YEAR is not None else ''
+pub_note = ('Only publications from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') are listed below. Full publication list available on '+r'\href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}'+'.') if period else ''
+talk_note = ('Only presentations from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') and upcoming scheduled talks are listed below.') if period else ''
+outputs['summaries'] += '\n'+r'\newcommand{\cvpublicationNote}{'+pub_note+'}'
+outputs['summaries'] += '\n'+r'\newcommand{\cvtalkNote}{'+talk_note+'}'
 # Funding range uses recorded grant start years, not inferred award dates.
 start_years = []
 for row in g:
