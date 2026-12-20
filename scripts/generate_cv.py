@@ -91,5 +91,25 @@ def compact(value):
     if value >= 1000: return f'{value/1000:.1f}'.rstrip('0').rstrip('.')+'k'
     return str(value)
 outputs['summaries'] += '\n'+r'\newcommand{\cvfundingCompact}{\euro{}'+compact(fund['EUR'])+(r'\par{\footnotesize + DKK '+compact(fund['DKK'])+'}' if fund['DKK'] else '')+'}'
+# Supervision: aggregate individual records, never render personal details.
+positions = {'Permanent staff': 'Permanent staff', 'Postdoc': 'Postdocs',
+             'PhD student': 'PhD students', 'Master student': 'Master students'}
+supervision_roles = {'Supervisor': 'Supervision', 'Co-supervisor': 'Supervision',
+                     'Mentor': 'Mentoring'}
+counts = Counter()
+for row in load('supervision'):
+    if row.get('position') not in positions or row.get('role') not in supervision_roles:
+        raise ValueError('Invalid supervision position or role')
+    counts[supervision_roles[row['role']], row['position']] += 1
+lines = []
+for role in ('Supervision', 'Mentoring'):
+    parts = []
+    for position, plural in positions.items():
+        n = counts[role, position]
+        if n:
+            parts.append(f'{n} {position if n == 1 else plural}')
+    if parts:
+        lines.append(item(role, r'\slash '.join(parts)))
+outputs['supervision'] = '\n\n'.join(lines)
 for name, body in outputs.items(): write(name,body)
 print(totals)

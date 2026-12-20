@@ -1,0 +1,147 @@
+# Replace null fields with actual information. Each record counts as one role.
+# Names and other personal details are not rendered in the CV.
+- name: Tru Huynh 
+  position: Permanent staff
+  start: 2024
+  status: ongoing 
+  role: Supervisor
+
+- name: Samuel Hoff
+  position: Postdoc
+  start: 2021
+  end: 2024
+  status: completed 
+  role: Supervisor
+
+- name: Tatiana Morozova 
+  position: Postdoc
+  start: 2023
+  end: 2024
+  status: completed
+  role: Supervisor
+
+- name: Salvatore Di Marco 
+  position: Postdoc
+  start: 2027
+  end: 2029
+  status: ongoing
+  role: Supervisor
+
+- name: Federico Ballabio 
+  position: Postdoc
+  start: 2027
+  end: 2029
+  status: ongoing
+  role: Supervisor
+
+- name: Vincent Schnapka
+  position: Postdoc
+  start: 2024
+  end: 2028
+  status: ongoing
+  role: Supervisor
+
+- name: Vincent Schnapka
+  position: Postdoc
+  start: 2024 
+  end: 2028 
+  status: ongoing 
+  role: Supervisor
+
+- name: Samiran Sen 
+  position: Postdoc
+  start: 2023 
+  end: 2027
+  status: ongoing 
+  role: Supervisor
+
+- name: Nicolas Portal
+  position: Postdoc
+  start: 2025
+  end: 2028 
+  status: ongoing 
+  role: Supervisor
+
+- name: Duc-Duy Vu 
+  position: Postdoc
+  start: 2025 
+  end: 2028
+  status: ongoing 
+  role: Supervisor
+
+- name: Ikram Mahmoudi 
+  position: Postdoc
+  start: 2025 
+  end: 2025
+  status: ongoing 
+  role: Supervisor
+
+- name: Margaux Heritier 
+  position: Postdoc
+  start: 2024
+  end: 2026 
+  status: completed 
+  role: Supervisor
+
+- name: Francesco Paolo Panei 
+  position: PhD student
+  start: 2021
+  end: 2024
+  status: completed
+  role: Supervisor
+
+- name: Carla Cabal Fernandez 
+  position: PhD student
+  start: 2022
+  end: 2025
+  status: completed
+  role: Supervisor
+
+- name: Camilla Caprai
+  position: PhD student
+  start: 2025
+  end: 2028
+  status: ongoing 
+  role: Supervisor
+
+- name: Francesco Righini 
+  position: PhD student
+  start: 2025
+  end: 2028
+  status: ongoing
+  role: Supervisor
+
+- name: Matteo Marengo 
+  position: PhD student
+  start: 2025
+  end: 2028
+  status: ongoing
+  role: Supervisor
+
+- name: Clarice Marty 
+  position: PhD student
+  start: 2024
+  end: 2027
+  status: ongoing
+  role: Supervisor
+
+- name: Giulio Tesei 
+  position: Postdoc
+  start: 2023
+  end: 2024
+  status: completed
+  role: Mentor
+
+- name: Mathis Fleury
+  position: Postdoc
+  start: 2026
+  end: 2027
+  status: completed
+  role: Mentor 
+
+- name: Lucile Kogey-Fuchs
+  position: PhD student 
+  start: 2026
+  end: 2027
+  status: ongoing
+  role: Mentor
