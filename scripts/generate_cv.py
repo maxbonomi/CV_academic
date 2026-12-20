@@ -2,6 +2,7 @@
 from pathlib import Path
 from collections import Counter
 import yaml
+import re
 from decimal import Decimal, ROUND_HALF_UP
 from urllib.request import urlopen
 import xml.etree.ElementTree as ET
@@ -135,6 +136,16 @@ for row in c:
 outputs['conference_funding']='\n\n'.join(lines)
 totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=rounded(research_eur),cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=rounded(conference_eur),cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
 outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
+# Funding range uses recorded grant start years, not inferred award dates.
+start_years = []
+for row in g:
+    match = re.match(r'^\s*(\d{4})(?!\d)', str(row['years']))
+    if not match:
+        raise ValueError(f"Invalid grant years: {row['years']}")
+    start_years.append(int(match.group(1)))
+funding_period = (str(min(start_years)) + '--' + str(max(start_years))
+                  if min(start_years) != max(start_years) else str(min(start_years))) if start_years else ''
+outputs['summaries'] += '\n'+r'\newcommand{\cvfundingPeriod}{'+funding_period+'}'
 # Compact funding display for the first page; exact totals remain in the section.
 def compact(value):
     if value >= 1_000_000: return f'{value/1_000_000:.2f}'.rstrip('0').rstrip('.')+'M'
