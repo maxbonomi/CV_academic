@@ -805,7 +805,7 @@
   - M. Bonomi
   - P. Robustelli
   - A. Srivastava
-  title: Clustering heterogenous ensembles of intrinsically disordered proteins with t-distributed stochastic neighbor embedding
+  title: Clustering heterogeneous conformational ensembles of intrinsically disordered proteins with t-distributed stochastic neighbor embedding
   journal: J. Chem. Theory Comput.
   volume: '19'
   pages: '4711'
@@ -922,7 +922,7 @@
   - C. Cozza
   - M. Bonomi
   - A. Pietropaolo
-  title: Multi-replica biased sampling for photoisomerization processes in conjugated polymers
+  title: Multi-replica biased sampling for photoswitchable π-conjugated polymers
   journal: J. Chem. Phys.
   volume: '154'
   pages: '174108'
@@ -1138,7 +1138,7 @@
   - M. Vendruscolo
   - J. L. Rubinstein
   - L. E. Kay
-  title: Inhibition of the ClpP protease via perturbation of a novel N-terminal conformational switch
+  title: Reversible inhibition of the ClpP protease via an N-terminal conformational switch
   journal: Proc. Natl. Acad. Sci. USA
   volume: '115'
   pages: E6447
@@ -1185,7 +1185,7 @@
   - V.N. Uversky
   - S.C.E. Tosatto
   - M. Vendruscolo
-  title: Simultaneous quantification of protein order and disorder using NMR spectroscopy
+  title: Simultaneous quantification of protein order and disorder
   journal: Nat. Chem. Biol.
   volume: '13'
   pages: '339'
@@ -1230,7 +1230,7 @@
   pages: '3298'
   status: published
 
-- year: 2016
+- year: 2017
   authors:
   - M. Bonomi
   - C. Camilloni
@@ -1276,7 +1276,7 @@
   pages: '31232'
   status: published
 
-- year: 2015
+- year: 2014
   authors:
   - A. Barducci
   - J. Pfaendtner
@@ -1398,7 +1398,7 @@
   pages: '2812'
   status: published
 
-- year: 2014
+- year: 2013
   authors:
   - B. Webb
   - K. Lasker
@@ -1453,7 +1453,7 @@
   - M.J.S. Kelly
   - F. Chu
   - D.A. Agard
-  title: Elucidating the mechanism of substrate recognition by the Hsp90 molecular chaperone
+  title: Elucidating the mechanism of substrate recognition by the bacterial Hsp90 molecular chaperone
   journal: J. Mol. Biol.
   volume: '426'
   pages: '2393'
