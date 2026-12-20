@@ -22,6 +22,20 @@
 \newcommand{\cventryspace}{5pt}
 \newcommand{\ecvitem}[2]{\par\noindent\begin{minipage}[t]{\cvleftwidth}\raggedright\small\color{muted}\bfseries #1\end{minipage}\hfill\begin{minipage}[t]{\cvrightwidth}\setlength{\parskip}{2pt}\raggedright #2\end{minipage}\par\vspace{\cventryspace}}
 \newcommand{\cvsummary}[1]{\par\noindent{\small\color{navy}\bfseries #1}\par\smallskip}
+\usepackage{changepage}
+
+\newcommand{\ecvlongitem}[2]{%
+  \par
+  \begin{adjustwidth}{.22\linewidth}{0pt}
+    \noindent
+    \makebox[0pt][r]{%
+      \makebox[.22\textwidth][l]{%
+        \small\color{muted}\bfseries #1}}%
+    \setlength{\parskip}{2pt}%
+    \raggedright #2\par
+  \end{adjustwidth}
+  \vspace{\cventryspace}
+}
 
 % Generated totals and formatting.
 \usepackage{siunitx,etoolbox}
@@ -181,9 +195,14 @@ My research focuses on the development of computational methods to characterize 
 \ecvsection{Expertise}
 
 
-\ecvitem{Journal reviewer}{42 international journals: Acta Crystallographica Section D, BMC Molecular and Cell Biology, Biochemical Society Transactions, Biointerphases, Biological Chemistry, Biophysical Journal, Chemical Physics Letters, Communications Chemistry, Computational and Structural Biotechnology Journal, Current Opinion in Structural Biology, Entropy, European Biophysics Journal, FEBS Letters, Frontiers Molecular Biosciences, International Journal of Molecular Sciences, iScience, Journal of Chemical Information and Modeling, Journal of Chemical Physics, Journal of Chemical Theory and Computation, Journal of Computational Chemistry, Journal of Molecular Liquids, Journal of Physical Chemistry, Journal of Theoretical and Computational Chemistry, Journal of the American Chemical Society, Langmuir, Matter, Nature Biotechnology, Nature Communication, Nature Computational Science, Nature Machine Intelligence, Nature Methods, PLoS Computational Biology, PLoS ONE, PLoS Pathogens, Protein Science, QRB Discovery, Science Advances, Scientific Reports, Structure, The Journal of Physical Chemistry Letters, Trends in Biochemical Sciences, WIREs Computational Molecular Science}
+\ecvitem{Journal reviewer}{>40 international journals, including:
+Nature Biotechnology, Nature Machine Intelligence, Nature Methods,
+Nature Computational Science, Nature Communications,
+Journal of the American Chemical Society, PLoS Pathogens, Science Advances,
+Structure, PLoS Computational Biology, WIREs Computational Molecular Science.}
 
-\ecvitem{Grant reviewer}{ERC Advanced Grant (Belgium, 2023--2026)
+
+\ecvlongitem{Grant reviewer}{ERC Advanced Grant (Belgium, 2023--2026)
 
 
 
@@ -237,7 +256,7 @@ ISF - Israel Science Foundation (Israel, 2019)
 
 Italian Ministry of Education, University, and Research (Italy, 2018)}
 
-\ecvitem{External expert}{UK Research and Innovation, Medical Research Council (UK, 2025)
+\ecvlongitem{External expert}{UK Research and Innovation, Medical Research Council (UK, 2025)
 
 
 
@@ -273,7 +292,7 @@ University of Michigan (USA, 2019)}
 
 WWTF - Vienna Science and Technology Fund (Austria, 2023)}
 
-\ecvitem{Editor}{Editorial Board ``PRX Life'' (2025--present)
+\ecvlongitem{Editor}{Editorial Board ``PRX Life'' (2025--present)
 
 
 
