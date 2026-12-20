@@ -22,7 +22,9 @@
 \newcommand{\cventryspace}{5pt}
 \newcommand{\ecvitem}[2]{\par\noindent\begin{minipage}[t]{\cvleftwidth}\raggedright\small\color{muted}\bfseries #1\end{minipage}\hfill\begin{minipage}[t]{\cvrightwidth}\setlength{\parskip}{2pt}\raggedright #2\end{minipage}\par\vspace{\cventryspace}}
 \newcommand{\cvsummary}[1]{\par\noindent{\small\color{navy}\bfseries #1}\par\smallskip}
-\usepackage{changepage,fontawesome5}
+\usepackage{changepage,fontawesome5,tikz}
+% Bluesky butterfly, drawn as a scalable monochrome vector icon.
+\newcommand{\cvBluesky}{\tikz[baseline=-.08ex,x=.95em,y=.95em]{\fill[.] (0.5,0.43) .. controls (0.40,0.23) and (0.13,-0.05) .. (0.06,0.12) .. controls (-0.02,0.31) and (0.16,0.43) .. (0.32,0.44) .. controls (0.02,0.40) and (0,0.59) .. (0,0.85) .. controls (0,1.10) and (0.35,0.83) .. (0.5,0.60) .. controls (0.65,0.83) and (1,1.10) .. (1,0.85) .. controls (1,0.59) and (0.98,0.40) .. (0.68,0.44) .. controls (0.84,0.43) and (1.02,0.31) .. (0.94,0.12) .. controls (0.87,-0.05) and (0.60,0.23) .. (0.5,0.43) -- cycle;}}
 
 \newcommand{\ecvlongitem}[2]{%
   \par
@@ -74,12 +76,12 @@
 \thispagestyle{empty}
 {\fontsize{30}{34}\selectfont\bfseries\color{navy} Massimiliano Bonomi}\par
 \vspace{5pt}
-{\large Head of Computational Structural Biology Lab, Institut Pasteur}\par
+{\large Head of Computational Structural Biology Unit, Institut Pasteur}\par
 Directeur de recherche, CNRS\par
-\vspace{3pt}
+\vspace{5pt}
 {\small 28 rue du Docteur Roux, 75015 Paris, France\par
-\vspace{6pt}
-\href{mailto:mbonomi@pasteur.fr}{\faEnvelope\enspace Email} \enspace\textperiodcentered\enspace \href{https://research.pasteur.fr/en/team/computational-structural-biology/}{\faGlobe\enspace Website} \enspace\textperiodcentered\enspace \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{\faGraduationCap\enspace Google Scholar} \enspace\textperiodcentered\enspace \href{https://orcid.org/0000-0002-7321-0004}{ORCID} \enspace\textperiodcentered\enspace \href{https://bsky.app/profile/bonomimax.bsky.social}{Bluesky} \enspace\textperiodcentered\enspace \href{https://www.linkedin.com/in/max-bonomi-57ba51125/}{LinkedIn}}
+\vspace{4pt}
+\href{mailto:mbonomi@pasteur.fr}{\faEnvelope\enspace Email} \enspace\textperiodcentered\enspace \href{https://research.pasteur.fr/en/team/computational-structural-biology/}{\faGlobe\enspace Website} \enspace\textperiodcentered\enspace \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{\faGraduationCap\enspace Google Scholar} \enspace\textperiodcentered\enspace \href{https://orcid.org/0000-0002-7321-0004}{\faOrcid\enspace ORCID} \enspace\textperiodcentered\enspace \href{https://bsky.app/profile/bonomimax.bsky.social}{\cvBluesky\enspace Bluesky} \enspace\textperiodcentered\enspace \href{https://www.linkedin.com/in/max-bonomi-57ba51125/}{\faLinkedin\enspace LinkedIn}}
 \cvhighlights
 \ecvsection{Research profile}
 My research focuses on the development of computational methods to characterize the structure, dynamics and function of biomolecular systems. I combine molecular simulations, statistical mechanics, artificial intelligence and experimental data to develop integrative approaches in structural biology. A central objective is to advance our understanding of complex and heterogeneous biomolecular systems while developing open-source computational tools for the scientific community.
