@@ -85,5 +85,11 @@ for row in c:
 outputs['conference_funding']='\n\n'.join(lines)
 totals=dict(cvpublications=len(p),cvpreprints=sum(r['status']=='preprint' for r in p),cvgrants=len(g),cvpi=roles['PI'],cvcopi=roles['co-PI'],cvfundingEUR=fund['EUR'],cvfundingDKK=fund['DKK'],cvconferencegrants=len(c),cvconferenceEUR=conf['EUR'],cvconferenceCHF=conf['CHF'],cvtalks=len(t),cvinvitedtalks=sum(r['type'] in {'invited','scheduled'} for r in t),cvscheduled=sum(r['type']=='scheduled' for r in t))
 outputs['summaries']='\n'.join(r'\expandafter\def\csname '+k+r'\endcsname{'+str(v)+'}' for k,v in totals.items())
+# Compact funding display for the first page; exact totals remain in the section.
+def compact(value):
+    if value >= 1_000_000: return f'{value/1_000_000:.2f}'.rstrip('0').rstrip('.')+'M'
+    if value >= 1000: return f'{value/1000:.1f}'.rstrip('0').rstrip('.')+'k'
+    return str(value)
+outputs['summaries'] += '\n'+r'\newcommand{\cvfundingCompact}{\euro{}'+compact(fund['EUR'])+(r'\par{\footnotesize + DKK '+compact(fund['DKK'])+'}' if fund['DKK'] else '')+'}'
 for name, body in outputs.items(): write(name,body)
 print(totals)

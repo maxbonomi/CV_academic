@@ -31,6 +31,20 @@
 \providecommand{\scholarHindex}{N/A}
 \providecommand{\scholarDate}{N/A}
 
+% First-page academic highlights.
+\newcommand{\cvmetric}[2]{\begin{minipage}[t]{.19\linewidth}\centering
+{\large\bfseries\color{navy}#1\par}
+{\footnotesize\color{muted}#2\par}\end{minipage}}
+\newcommand{\cvhighlights}{%
+\par\medskip{\color{navy!35}\hrule}\medskip
+\noindent\cvmetric{\cvtotal{cvpublications}}{Publications}\hfill
+\cvmetric{\scholarCitations}{Citations}\hfill
+\cvmetric{\scholarHindex}{h-index}\hfill
+\cvmetric{\cvfundingCompact}{Lab funding}\hfill
+\cvmetric{\cvtotal{cvinvitedtalks}}{Invited talks}\par
+\medskip{\color{navy!35}\hrule}\smallskip
+{\footnotesize\color{muted}Citation metrics: \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}\ifdefstring{\scholarDate}{N/A}{ (unavailable)}{ (\scholarDate)}. \par}}
+
 \begin{document}
 \thispagestyle{empty}
 {\fontsize{30}{34}\selectfont\bfseries\color{navy} Massimiliano Bonomi}\par
@@ -41,6 +55,9 @@ Directeur de recherche, CNRS \quad | \quad PRAIRIE Fellow\par
 {\small 28 rue du Docteur Roux, 75015 Paris, France\par
 \href{mailto:mbonomi@pasteur.fr}{mbonomi@pasteur.fr} \quad | \quad \href{https://research.pasteur.fr/en/team/computational-structural-biology/}{Lab website} \quad | \quad \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}\par
 \href{https://orcid.org/0000-0002-7321-0004}{ORCID: 0000-0002-7321-0004} \quad | \quad \href{https://bsky.app/profile/bonomimax.bsky.social}{@bonomimax.bsky.social}}
+\cvhighlights
+\ecvsection{Research profile}
+My research focuses on the development of computational methods to characterize the structure, dynamics and function of biomolecular systems. I combine molecular simulations, statistical mechanics, artificial intelligence and experimental data to develop integrative approaches in structural biology. A central objective is to advance our understanding of complex and heterogeneous biomolecular systems while developing open-source computational tools for the scientific community.
 \ecvsection{Professional experience}
 
 \ecvitem{2024-Present}{\textbf{Head of Computational Structural Biology Unit}\par Institut Pasteur (France)}
