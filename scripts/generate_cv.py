@@ -9,7 +9,7 @@ DISPLAY_YEARS = 5  # Set to None to display the complete career.
 CURRENT_YEAR = date.today().year
 FIRST_YEAR = CURRENT_YEAR - DISPLAY_YEARS + 1 if DISPLAY_YEARS is not None else None
 from decimal import Decimal, ROUND_HALF_UP
-from urllib.request import urlopen
+import subprocess
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -44,15 +44,19 @@ def eur(value, currency):
         return Decimal(value)
     if len(rates) == 1:
         try:
-            with urlopen('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml', timeout=20) as response:
-                root = ET.fromstring(response.read())
+            xml_data = subprocess.check_output([
+                '/usr/bin/curl', '--fail', '--silent', '--show-error',
+                '--location', '--max-time', '20',
+                'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml'
+            ])
+            root = ET.fromstring(xml_data)
             daily = {node.attrib['currency']: Decimal(node.attrib['rate'])
                      for node in root.iter() if 'currency' in node.attrib and 'rate' in node.attrib}
             if not daily or any(not r.is_finite() or r <= 0 for r in daily.values()):
                 raise ValueError('Invalid ECB rates')
             rates.update(daily)
         except Exception as exc:
-            raise RuntimeError('Cannot retrieve latest ECB exchange rates; internet access required') from exc
+            raise RuntimeError(f'Cannot retrieve latest ECB exchange rates: {exc}') from exc
     if currency not in rates:
         raise ValueError(f'No ECB reference rate for {currency}')
     return Decimal(value) / rates[currency]
