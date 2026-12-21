@@ -21,6 +21,7 @@
   journal: J. Am. Chem. Soc.
   volume: '148'
   pages: '53777'
+  doi: 10.1021/jacs.6c18311
   status: published
 
 - year: 2026
@@ -56,6 +57,7 @@
   title: 'PED in 2027: integrating experimental and predicted protein conformational ensembles at scale'
   journal: Nucleic Acids Research
   pages: gkag1048
+  doi: 10.1093/nar/gkag1048
   status: published
 
 - year: 2026
@@ -261,6 +263,7 @@
   journal: Nat. Struct. Mol. Biol.
   volume: '33'
   pages: '1733'
+  doi: 10.1038/s41594-026-01891-8
   status: published
 
 - year: 2026
@@ -274,6 +277,7 @@
   journal: J. Chem. Theory Comput.
   volume: '22'
   pages: '7407'
+  doi: 10.1021/acs.jctc.6c00868
   status: published
 
 - year: 2026
@@ -286,6 +290,7 @@
   journal: Nat. Commun.
   volume: '17'
   pages: '2399'
+  doi: 10.1038/s41467-026-69172-y
   status: published
 
 - year: 2026
@@ -299,6 +304,7 @@
   journal: J. Phys. Chem. B.
   volume: '130'
   pages: '2504'
+  doi: 10.1021/acs.jpcb.5c07562
   status: published
 
 - year: 2026
@@ -309,6 +315,7 @@
   journal: Nat. Methods
   volume: '23'
   pages: '1100'
+  doi: 10.1038/s41592-026-03084-z
   status: published
 
 - year: 2025
@@ -535,6 +542,7 @@
   journal: Nat. Commun.
   volume: '16'
   pages: '4549'
+  doi: 10.1038/s41467-025-59769-0
   status: published
 
 - year: 2025
@@ -561,6 +569,7 @@
   journal: Structure
   volume: '33'
   pages: '1700'
+  doi: 10.1016/j.str.2025.07.013
   status: published
 
 - year: 2025
@@ -586,6 +595,7 @@
   journal: Nat. Commun.
   volume: '16'
   pages: '7491'
+  doi: 10.1038/s41467-025-62750-6
   status: published
 
 - year: 2025
@@ -599,6 +609,7 @@
   journal: Nat. Commun.
   volume: '16'
   pages: '9036'
+  doi: 10.1038/s41467-025-64098-3
   status: published
 
 - year: 2025
@@ -618,6 +629,7 @@
   title: Product-stabilized filamentation by human glutamine synthetase allosterically tunes metabolic activity
   journal: eLife
   pages: 14:RP108336
+  doi: 10.7554/eLife.108336
   status: published
 
 - year: 2025
@@ -654,6 +666,7 @@
   journal: Nat. Commun.
   volume: '15'
   pages: '5725'
+  doi: 10.1038/s41467-024-49638-7
   status: published
 
 - year: 2024
@@ -666,6 +679,7 @@
   journal: Curr. Opin. Struct. Biol.
   volume: '84'
   pages: '102746'
+  doi: 10.1016/j.sbi.2023.102746
   status: published
 
 - year: 2024
@@ -678,6 +692,7 @@
   journal: PLoS Comput. Biol.
   volume: '20'
   pages: e1012180
+  doi: 10.1371/journal.pcbi.1012180
   status: published
 
 - year: 2024
@@ -705,6 +720,7 @@
   journal: Structure
   volume: '32'
   pages: '1281'
+  doi: 10.1016/j.str.2024.07.019
   status: published
 
 - year: 2023
@@ -722,6 +738,7 @@
   journal: Chemical Science
   volume: '14'
   pages: '10671'
+  doi: 10.1039/d2sc05962b
   status: published
 
 - year: 2023
@@ -749,6 +766,7 @@
   journal: Viruses
   volume: '15'
   pages: '1897'
+  doi: 10.3390/v15091897
   status: published
 
 - year: 2023
@@ -781,6 +799,7 @@
   title: SARS-CoV-2-related bat virus behavior in human-relevant models sheds light on the origin of COVID-19
   journal: EMBO Reports
   pages: e56055
+  doi: 10.15252/embr.202256055
   status: published
 
 - year: 2023
@@ -796,6 +815,7 @@
   journal: Viruses
   volume: '15'
   pages: '1227'
+  doi: 10.3390/v15061227
   status: published
 
 - year: 2023
@@ -809,6 +829,7 @@
   journal: J. Chem. Theory Comput.
   volume: '19'
   pages: '4711'
+  doi: 10.1021/acs.jctc.3c00224
   status: published
 
 - year: 2023
@@ -823,6 +844,7 @@
   journal: Biochemistry
   volume: '62'
   pages: '2407'
+  doi: 10.1021/acs.biochem.3c00010
   status: published
 
 - year: 2022
@@ -833,6 +855,7 @@
   journal: eLife
   volume: '11'
   pages: e78549
+  doi: 10.7554/eLife.78549
   status: published
 
 - year: 2022
@@ -848,6 +871,7 @@
   journal: Biophys. J.
   volume: '121'
   pages: '4476'
+  doi: 10.1016/j.bpj.2022.11.001
   status: published
 
 - year: 2022
@@ -861,6 +885,7 @@
   journal: Bioinformatics
   volume: '38'
   pages: '4185'
+  doi: 10.1093/bioinformatics/btac483
   status: published
 
 - year: 2022
@@ -1019,6 +1044,7 @@
   journal: Curr. Opin. Struct. Biol.
   volume: '56'
   pages: '37'
+  doi: 10.1016/j.sbi.2018.10.006
   status: published
 
 - year: 2019
@@ -1060,6 +1086,7 @@
   journal: Nat. Methods
   volume: '16'
   pages: '670'
+  doi: 10.1038/s41592-019-0506-8
   status: published
 
 - year: 2018
@@ -1075,6 +1102,7 @@
   journal: Protein Sci.
   volume: '27'
   pages: '245'
+  doi: 10.1002/pro.3311
   status: published
 
 - year: 2018
@@ -1086,6 +1114,7 @@
   journal: Biophys. J.
   volume: '114'
   pages: '1604'
+  doi: 10.1016/j.bpj.2018.02.028
   status: published
 
 - year: 2018
@@ -1142,6 +1171,7 @@
   journal: Proc. Natl. Acad. Sci. USA
   volume: '115'
   pages: E6447
+  doi: 10.1073/pnas.1805125115
   status: published
 
 - year: 2018
@@ -1203,6 +1233,7 @@
   journal: J. Mol. Biol.
   volume: '429'
   pages: '2772'
+  doi: 10.1016/j.jmb.2017.07.016
   status: published
 
 - year: 2017
@@ -1228,6 +1259,7 @@
   journal: Mol. Biol. Cell.
   volume: '28'
   pages: '3298'
+  doi: 10.1091/mbc.E17-06-0397
   status: published
 
 - year: 2017
@@ -1239,6 +1271,7 @@
   volume: '33'
   publication_year: 2017
   pages: '3999'
+  doi: 10.1093/bioinformatics/btx529
   status: published
 
 - year: 2016
@@ -1251,6 +1284,7 @@
   journal: Sci. Adv.
   volume: '2'
   pages: e1501177
+  doi: 10.1126/sciadv.1501177
   status: published
 
 - year: 2016
@@ -1263,6 +1297,7 @@
   journal: Phys. Chem. Chem. Phys.
   volume: '18'
   pages: '9036'
+  doi: 10.1039/c5cp05527j
   status: published
 
 - year: 2016
@@ -1274,6 +1309,7 @@
   journal: Sci. Rep.
   volume: '6'
   pages: '31232'
+  doi: 10.1038/srep31232
   status: published
 
 - year: 2014
@@ -1284,6 +1320,7 @@
   title: Tackling sampling challenges in biomolecular simulations
   journal: Molecular Modeling of Proteins II Ed.
   pages: '151'
+  doi: 10.1007/978-1-4939-1465-4_8
   status: published
 
 - year: 2015
@@ -1296,6 +1333,7 @@
   journal: J. Chem. Theory Comput.
   volume: '11'
   pages: '2'
+  doi: 10.1021/ct500718s
   status: published
 
 - year: 2015
@@ -1334,6 +1372,7 @@
   journal: Nat. Commun.
   volume: '6'
   pages: '8673'
+  doi: 10.1038/ncomms9673
   status: published
 
 - year: 2015
@@ -1355,6 +1394,7 @@
   journal: PLoS ONE
   volume: '10'
   pages: e0135455
+  doi: 10.1371/journal.pone.0135455
   status: published
 
 - year: 2015
@@ -1377,6 +1417,7 @@
   journal: J. Chem. Theory Comput.
   volume: '11'
   pages: '5062'
+  doi: 10.1021/acs.jctc.5b00846
   status: published
 
 - year: 2014
@@ -1396,6 +1437,7 @@
   journal: Mol. Cell. Proteomics
   volume: '13'
   pages: '2812'
+  doi: 10.1074/mcp.M114.040824
   status: published
 
 - year: 2013
@@ -1441,6 +1483,7 @@
   journal: PLoS Comput. Biol.
   volume: '10'
   pages: e1003464
+  doi: 10.1371/journal.pcbi.1003464
   status: published
 
 - year: 2014
@@ -1457,6 +1500,7 @@
   journal: J. Mol. Biol.
   volume: '426'
   pages: '2393'
+  doi: 10.1016/j.jmb.2014.04.001
   status: published
 
 - year: 2014
@@ -1473,6 +1517,7 @@
   journal: Structure
   volume: '22'
   pages: '1239'
+  doi: 10.1016/j.str.2014.04.019
   status: published
 
 - year: 2013
@@ -1493,6 +1538,7 @@
   journal: Nature
   volume: '496'
   pages: '533'
+  doi: 10.1038/nature12042
   status: published
 
 - year: 2013
@@ -1549,6 +1595,7 @@
   journal: J. Biol. Chem.
   volume: '287'
   pages: '37745'
+  doi: 10.1074/jbc.m112.388157
   status: published
 
 - year: 2012
@@ -1560,6 +1607,7 @@
   journal: J. Chem. Theory Comput.
   volume: '8'
   pages: '2189'
+  doi: 10.1021/ct300297t
   status: published
 
 - year: 2011
@@ -1571,6 +1619,7 @@
   journal: WIREs Comput. Mol. Sci.
   volume: '1'
   pages: '826'
+  doi: 10.1002/wcms.31
   status: published
 
 - year: 2011
@@ -1583,6 +1632,7 @@
   journal: J. Comp. Chem.
   volume: '32'
   pages: '2627'
+  doi: 10.1002/jcc.21842
   status: published
 
 - year: 2011
@@ -1594,6 +1644,7 @@
   journal: J. Chem. Theory Comput.
   volume: '7'
   pages: '1928'
+  doi: 10.1021/ct100646f
   status: published
 
 - year: 2010
@@ -1606,6 +1657,7 @@
   journal: PLoS ONE
   volume: '5'
   pages: e13208
+  doi: 10.1371/journal.pone.0013208
   status: published
 
 - year: 2010
@@ -1672,6 +1724,7 @@
   journal: Comp. Phys. Comm.
   volume: '180'
   pages: '1961'
+  doi: 10.1016/j.cpc.2009.05.011
   status: published
 
 - year: 2008
