@@ -126,6 +126,15 @@ for name, rows, render, category, allowed in [('publications',p,publication,'sta
         lines.append(item(year if year != last else '',body))
         last = year
     outputs[name] = '\n\n'.join(lines)
+# Selected publications: career-wide, opt-in, most recent first.
+selected = sorted((row for row in p if row.get('selected', False) is True),
+                  key=lambda row: row['year'], reverse=True)
+if len(selected) > 5:
+    raise ValueError('Select at most five publications (selected: true)')
+outputs['selected_publications'] = '\n\n'.join(
+    item('', r'\textbf{[' + str(number) + r']}\enspace ' + publication(row))
+    for number, row in enumerate(selected, 1)
+)
 fund, conf, roles = Counter(), Counter(), Counter()
 research_eur = conference_eur = Decimal(0)
 lines = []
@@ -152,6 +161,7 @@ period = f'{FIRST_YEAR}--{CURRENT_YEAR}' if FIRST_YEAR is not None else ''
 pub_note = ('Only publications from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') are listed below. Full publication list available on '+r'\href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}'+'.') if period else ''
 talk_note = ('Only presentations from the last '+str(DISPLAY_YEARS)+' calendar years ('+period+') and upcoming talks are listed below.') if period else ''
 outputs['summaries'] += '\n'+r'\newcommand{\cvpublicationNote}{'+pub_note+'}'
+outputs['summaries'] += '\n'+r'\newcommand{\cvselectedCount}{'+str(len(selected))+'}'
 outputs['summaries'] += '\n'+r'\newcommand{\cvtalkNote}{'+talk_note+'}'
 # Funding range uses recorded grant start years, not inferred award dates.
 start_years = []

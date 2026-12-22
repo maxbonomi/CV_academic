@@ -292,6 +292,7 @@
   pages: '2399'
   doi: 10.1038/s41467-026-69172-y
   status: published
+  selected: true
 
 - year: 2026
   authors:
@@ -632,7 +633,7 @@
   doi: 10.7554/eLife.108336
   status: published
 
-- year: 2025
+- year: 2026
   authors:
   - C. Léger
   - S. E. Hoff
@@ -668,6 +669,7 @@
   pages: '5725'
   doi: 10.1038/s41467-024-49638-7
   status: published
+  selected: true
 
 - year: 2024
   authors:
@@ -922,6 +924,7 @@
   pages: '330'
   doi: 10.1038/s41586-022-04532-4
   status: published
+  selected: true
 
 - year: 2021
   authors:
@@ -1088,6 +1091,7 @@
   pages: '670'
   doi: 10.1038/s41592-019-0506-8
   status: published
+  selected: true
 
 - year: 2018
   authors:
@@ -1286,6 +1290,7 @@
   pages: e1501177
   doi: 10.1126/sciadv.1501177
   status: published
+  selected: true
 
 - year: 2016
   authors:

@@ -127,6 +127,20 @@ My research focuses on the development of computational methods to characterize 
     \enspace\textbullet\enspace h-index: \scholarHindex}
 {\footnotesize\color{muted}Source: \href{https://scholar.google.com/citations?user=nnVS26YAAAAJ}{Google Scholar}%
 \ifdefstring{\scholarDate}{N/A}{ (metrics unavailable)}{ (updated \scholarDate)}\par}
+\ifnum\cvselectedCount>0\relax
+\medskip
+\Needspace{5\baselineskip}
+\cvsummary{Selected publications}
+\begingroup
+\renewcommand{\cvleftwidth}{.12\linewidth}
+\renewcommand{\cvrightwidth}{.85\linewidth}
+\renewcommand{\cventryspace}{3pt}
+\input{generated/selected_publications.tex}
+\endgroup
+\medskip
+\Needspace{5\baselineskip}
+\cvsummary{Recent publications}
+\fi
 \ifdefempty{\cvpublicationNote}{}{\par{\footnotesize\color{muted}\itshape\cvpublicationNote\par}}
 \medskip
 
