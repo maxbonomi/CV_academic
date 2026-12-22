@@ -696,6 +696,7 @@
   pages: e1012180
   doi: 10.1371/journal.pcbi.1012180
   status: published
+  selected: true
 
 - year: 2024
   authors:
@@ -1290,7 +1291,6 @@
   pages: e1501177
   doi: 10.1126/sciadv.1501177
   status: published
-  selected: true
 
 - year: 2016
   authors:
